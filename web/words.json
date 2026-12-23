@@ -1,0 +1,1017 @@
+[
+{
+"line": 1,
+"text": "Ever",
+"start": 0.5,
+"end": 0.68,
+"ph": "ˈɛvə"
+},
+{
+"line": 1,
+"text": "wondered",
+"start": 0.68,
+"end": 0.96,
+"ph": "wˈʌndəd"
+},
+{
+"line": 1,
+"text": "why",
+"start": 0.96,
+"end": 1.46,
+"ph": "wˈaɪ"
+},
+{
+"line": 1,
+"text": "the",
+"start": 1.46,
+"end": 1.64,
+"ph": "ðə"
+},
+{
+"line": 1,
+"text": "sky",
+"start": 1.64,
+"end": 1.88,
+"ph": "skˈaɪ"
+},
+{
+"line": 1,
+"text": "sometimes",
+"start": 1.88,
+"end": 2.64,
+"ph": "sˈʌmtaɪmz"
+},
+{
+"line": 1,
+"text": "drops",
+"start": 2.64,
+"end": 2.9,
+"ph": "dɹˈɒps"
+},
+{
+"line": 1,
+"text": "snow",
+"start": 2.9,
+"end": 3.32,
+"ph": "snˈəʊ"
+},
+{
+"line": 1,
+"text": "instead",
+"start": 3.32,
+"end": 3.88,
+"ph": "ɪnstˈɛd"
+},
+{
+"line": 1,
+"text": "of",
+"start": 3.88,
+"end": 4.02,
+"ph": "ɒv"
+},
+{
+"line": 1,
+"text": "rain?",
+"start": 4.02,
+"end": 4.3,
+"ph": "ɹˈeɪn"
+},
+{
+"line": 1,
+"text": "Let's",
+"start": 5.16,
+"end": 5.28,
+"ph": "lˈɛts"
+},
+{
+"line": 1,
+"text": "look",
+"start": 5.28,
+"end": 5.42,
+"ph": "lˈʊk"
+},
+{
+"line": 1,
+"text": "inside",
+"start": 5.42,
+"end": 5.72,
+"ph": "ɪnsˈaɪd"
+},
+{
+"line": 1,
+"text": "a",
+"start": 5.72,
+"end": 6.02,
+"ph": "ˈeɪ"
+},
+{
+"line": 1,
+"text": "cloud!",
+"start": 6.02,
+"end": 6.24,
+"ph": "klˈaʊd"
+},
+{
+"line": 2,
+"text": "Inside",
+"start": 7.851,
+"end": 8.231,
+"ph": "ɪnsˈaɪd"
+},
+{
+"line": 2,
+"text": "very",
+"start": 8.231,
+"end": 8.651,
+"ph": "vˈɛɹi"
+},
+{
+"line": 2,
+"text": "cold",
+"start": 8.651,
+"end": 9.071,
+"ph": "kˈəʊld"
+},
+{
+"line": 2,
+"text": "clouds,",
+"start": 9.071,
+"end": 9.451,
+"ph": "klˈaʊdz"
+},
+{
+"line": 2,
+"text": "water",
+"start": 10.011,
+"end": 10.231,
+"ph": "wˈɔːtə"
+},
+{
+"line": 2,
+"text": "vapour",
+"start": 10.231,
+"end": 10.571,
+"ph": "vˈeɪpə"
+},
+{
+"line": 2,
+"text": "can",
+"start": 10.571,
+"end": 10.951,
+"ph": "kˈan"
+},
+{
+"line": 2,
+"text": "turn",
+"start": 10.951,
+"end": 11.231,
+"ph": "tˈɜːn"
+},
+{
+"line": 2,
+"text": "directly",
+"start": 11.231,
+"end": 11.651,
+"ph": "daɪɹˈɛktli"
+},
+{
+"line": 2,
+"text": "into",
+"start": 11.651,
+"end": 12.151,
+"ph": "ˌɪntʊ"
+},
+{
+"line": 2,
+"text": "tiny",
+"start": 12.151,
+"end": 12.491,
+"ph": "tˈaɪni"
+},
+{
+"line": 2,
+"text": "ice",
+"start": 12.491,
+"end": 12.891,
+"ph": "ˈaɪs"
+},
+{
+"line": 2,
+"text": "crystals.",
+"start": 12.891,
+"end": 13.191,
+"ph": "kɹˈɪstəlz"
+},
+{
+"line": 2,
+"text": "That's",
+"start": 14.191,
+"end": 14.411,
+"ph": "ðˈats"
+},
+{
+"line": 2,
+"text": "how",
+"start": 14.411,
+"end": 14.571,
+"ph": "hˈaʊ"
+},
+{
+"line": 2,
+"text": "a",
+"start": 14.571,
+"end": 14.671,
+"ph": "ˈeɪ"
+},
+{
+"line": 2,
+"text": "snowflake",
+"start": 14.671,
+"end": 15.211,
+"ph": "snˈəʊfleɪk"
+},
+{
+"line": 2,
+"text": "begins.",
+"start": 15.211,
+"end": 15.631,
+"ph": "bɪɡˈɪnz"
+},
+{
+"line": 3,
+"text": "More",
+"start": 16.735,
+"end": 16.935,
+"ph": "mˈɔː"
+},
+{
+"line": 3,
+"text": "water",
+"start": 16.935,
+"end": 17.135,
+"ph": "wˈɔːtə"
+},
+{
+"line": 3,
+"text": "vapour",
+"start": 17.135,
+"end": 17.515,
+"ph": "vˈeɪpə"
+},
+{
+"line": 3,
+"text": "joins",
+"start": 17.515,
+"end": 18.055,
+"ph": "dʒˈɔɪnz"
+},
+{
+"line": 3,
+"text": "the",
+"start": 18.055,
+"end": 18.455,
+"ph": "ðə"
+},
+{
+"line": 3,
+"text": "crystal",
+"start": 18.455,
+"end": 18.635,
+"ph": "kɹˈɪstəl"
+},
+{
+"line": 3,
+"text": "as",
+"start": 18.635,
+"end": 19.255,
+"ph": "az"
+},
+{
+"line": 3,
+"text": "it",
+"start": 19.255,
+"end": 19.355,
+"ph": "ɪt"
+},
+{
+"line": 3,
+"text": "falls.",
+"start": 19.355,
+"end": 19.675,
+"ph": "fˈɔːlz"
+},
+{
+"line": 3,
+"text": "Its",
+"start": 20.675,
+"end": 20.715,
+"ph": "ɪts"
+},
+{
+"line": 3,
+"text": "six-sided",
+"start": 20.715,
+"end": 21.335,
+"ph": "sˈɪkssaɪdɪd"
+},
+{
+"line": 3,
+"text": "structure",
+"start": 21.335,
+"end": 21.735,
+"ph": "stɹˈʌktʃə"
+},
+{
+"line": 3,
+"text": "helps",
+"start": 21.735,
+"end": 22.355,
+"ph": "hˈɛlps"
+},
+{
+"line": 3,
+"text": "it",
+"start": 22.355,
+"end": 22.615,
+"ph": "ɪt"
+},
+{
+"line": 3,
+"text": "grow",
+"start": 22.615,
+"end": 22.855,
+"ph": "ɡɹˈəʊ"
+},
+{
+"line": 3,
+"text": "those",
+"start": 22.855,
+"end": 23.175,
+"ph": "ðˈəʊz"
+},
+{
+"line": 3,
+"text": "beautiful",
+"start": 23.175,
+"end": 23.695,
+"ph": "bjˈuːtifəl"
+},
+{
+"line": 3,
+"text": "branches.",
+"start": 23.695,
+"end": 24.055,
+"ph": "bɹˈantʃɪz"
+},
+{
+"line": 4,
+"text": "If",
+"start": 26.929,
+"end": 27.049,
+"ph": "ɪf"
+},
+{
+"line": 4,
+"text": "the",
+"start": 27.049,
+"end": 27.189,
+"ph": "ðə"
+},
+{
+"line": 4,
+"text": "air",
+"start": 27.189,
+"end": 27.389,
+"ph": "ˈeə"
+},
+{
+"line": 4,
+"text": "below",
+"start": 27.389,
+"end": 27.629,
+"ph": "bɪlˈəʊ"
+},
+{
+"line": 4,
+"text": "stays",
+"start": 27.629,
+"end": 28.049,
+"ph": "stˈeɪz"
+},
+{
+"line": 4,
+"text": "cold",
+"start": 28.049,
+"end": 28.409,
+"ph": "kˈəʊld"
+},
+{
+"line": 4,
+"text": "enough,",
+"start": 28.409,
+"end": 28.729,
+"ph": "ɪnˈʌf"
+},
+{
+"line": 4,
+"text": "snow",
+"start": 29.009,
+"end": 29.369,
+"ph": "snˈəʊ"
+},
+{
+"line": 4,
+"text": "reaches",
+"start": 29.369,
+"end": 29.769,
+"ph": "ɹˈiːtʃɪz"
+},
+{
+"line": 4,
+"text": "the",
+"start": 29.769,
+"end": 30.029,
+"ph": "ðə"
+},
+{
+"line": 4,
+"text": "ground.",
+"start": 30.029,
+"end": 30.289,
+"ph": "ɡɹˈaʊnd"
+},
+{
+"line": 4,
+"text": "Through",
+"start": 31.289,
+"end": 31.289,
+"ph": "θɹˈuː"
+},
+{
+"line": 4,
+"text": "a",
+"start": 31.289,
+"end": 31.429,
+"ph": "ˈeɪ"
+},
+{
+"line": 4,
+"text": "deep",
+"start": 31.429,
+"end": 31.649,
+"ph": "dˈiːp"
+},
+{
+"line": 4,
+"text": "enough",
+"start": 31.649,
+"end": 31.849,
+"ph": "ɪnˈʌf"
+},
+{
+"line": 4,
+"text": "layer",
+"start": 31.849,
+"end": 32.289,
+"ph": "lˈeɪə"
+},
+{
+"line": 4,
+"text": "of",
+"start": 32.289,
+"end": 32.529,
+"ph": "ɒv"
+},
+{
+"line": 4,
+"text": "warmer",
+"start": 32.529,
+"end": 32.749,
+"ph": "wˈɔːmə"
+},
+{
+"line": 4,
+"text": "air,",
+"start": 32.749,
+"end": 33.249,
+"ph": "ˈeə"
+},
+{
+"line": 4,
+"text": "it",
+"start": 33.509,
+"end": 33.669,
+"ph": "ɪt"
+},
+{
+"line": 4,
+"text": "melts",
+"start": 33.669,
+"end": 33.869,
+"ph": "mˈɛlts"
+},
+{
+"line": 4,
+"text": "into",
+"start": 33.869,
+"end": 34.249,
+"ph": "ˌɪntʊ"
+},
+{
+"line": 4,
+"text": "rain.",
+"start": 34.249,
+"end": 34.489,
+"ph": "ɹˈeɪn"
+},
+{
+"line": 5,
+"text": "And",
+"start": 36.571,
+"end": 36.671,
+"ph": "and"
+},
+{
+"line": 5,
+"text": "snow",
+"start": 36.671,
+"end": 36.971,
+"ph": "snˈəʊ"
+},
+{
+"line": 5,
+"text": "isn't",
+"start": 36.971,
+"end": 37.451,
+"ph": "ˈɪzənt"
+},
+{
+"line": 5,
+"text": "just",
+"start": 37.451,
+"end": 37.651,
+"ph": "dʒˈʌst"
+},
+{
+"line": 5,
+"text": "European!",
+"start": 37.651,
+"end": 38.011,
+"ph": "jˌʊəɹəpˈiən"
+},
+{
+"line": 5,
+"text": "It",
+"start": 39.091,
+"end": 39.111,
+"ph": "ɪt"
+},
+{
+"line": 5,
+"text": "falls",
+"start": 39.111,
+"end": 39.331,
+"ph": "fˈɔːlz"
+},
+{
+"line": 5,
+"text": "in",
+"start": 39.331,
+"end": 39.671,
+"ph": "ˈɪn"
+},
+{
+"line": 5,
+"text": "parts",
+"start": 39.671,
+"end": 39.911,
+"ph": "pˈɑːts"
+},
+{
+"line": 5,
+"text": "of",
+"start": 39.911,
+"end": 40.151,
+"ph": "ɒv"
+},
+{
+"line": 5,
+"text": "Africa,",
+"start": 40.151,
+"end": 40.551,
+"ph": "ˈafɹɪkə"
+},
+{
+"line": 5,
+"text": "Asia,",
+"start": 40.971,
+"end": 41.211,
+"ph": "ˈeɪʃə"
+},
+{
+"line": 5,
+"text": "the",
+"start": 41.751,
+"end": 41.771,
+"ph": "ðə"
+},
+{
+"line": 5,
+"text": "Americas,",
+"start": 41.771,
+"end": 42.131,
+"ph": "ɐmˈɛɹɪkəz"
+},
+{
+"line": 5,
+"text": "Australia—",
+"start": 42.631,
+"end": 42.991,
+"ph": "ɒstɹˈeɪliə"
+},
+{
+"line": 5,
+"text": "and,",
+"start": 43.431,
+"end": 43.491,
+"ph": "and"
+},
+{
+"line": 5,
+"text": "of",
+"start": 43.491,
+"end": 43.611,
+"ph": "ɒv"
+},
+{
+"line": 5,
+"text": "course,",
+"start": 43.611,
+"end": 43.831,
+"ph": "kˈɔːs"
+},
+{
+"line": 5,
+"text": "Antarctica.",
+"start": 43.831,
+"end": 44.531,
+"ph": "antˈɑːktɪkə"
+},
+{
+"line": 6,
+"text": "Higher",
+"start": 46.205,
+"end": 46.678,
+"ph": "hˈaɪə"
+},
+{
+"line": 6,
+"text": "places",
+"start": 46.678,
+"end": 47.152,
+"ph": "plˈeɪsɪz"
+},
+{
+"line": 6,
+"text": "are",
+"start": 47.152,
+"end": 47.422,
+"ph": "ɑː"
+},
+{
+"line": 6,
+"text": "often",
+"start": 47.422,
+"end": 47.828,
+"ph": "ˈɒfən"
+},
+{
+"line": 6,
+"text": "colder.",
+"start": 47.828,
+"end": 48.302,
+"ph": "kˈəʊldə"
+},
+{
+"line": 6,
+"text": "So",
+"start": 48.302,
+"end": 48.505,
+"ph": "sˈəʊ"
+},
+{
+"line": 6,
+"text": "are",
+"start": 48.505,
+"end": 48.775,
+"ph": "ɑː"
+},
+{
+"line": 6,
+"text": "places",
+"start": 48.775,
+"end": 49.249,
+"ph": "plˈeɪsɪz"
+},
+{
+"line": 6,
+"text": "nearer",
+"start": 49.249,
+"end": 49.722,
+"ph": "nˈiəɹə"
+},
+{
+"line": 6,
+"text": "the",
+"start": 49.722,
+"end": 49.993,
+"ph": "ðə"
+},
+{
+"line": 6,
+"text": "poles.",
+"start": 49.993,
+"end": 50.399,
+"ph": "pˈəʊlz"
+},
+{
+"line": 6,
+"text": "But",
+"start": 50.399,
+"end": 50.669,
+"ph": "bˌʌt"
+},
+{
+"line": 6,
+"text": "snow",
+"start": 50.669,
+"end": 51.008,
+"ph": "snˈəʊ"
+},
+{
+"line": 6,
+"text": "also",
+"start": 51.008,
+"end": 51.346,
+"ph": "ˈɔːlsəʊ"
+},
+{
+"line": 6,
+"text": "needs",
+"start": 51.346,
+"end": 51.752,
+"ph": "nˈiːdz"
+},
+{
+"line": 6,
+"text": "moisture",
+"start": 51.752,
+"end": 52.361,
+"ph": "mˈɔɪstʃə"
+},
+{
+"line": 6,
+"text": "in",
+"start": 52.361,
+"end": 52.563,
+"ph": "ˈɪn"
+},
+{
+"line": 6,
+"text": "the",
+"start": 52.563,
+"end": 52.834,
+"ph": "ðə"
+},
+{
+"line": 6,
+"text": "air.",
+"start": 52.834,
+"end": 53.105,
+"ph": "ˈeə"
+},
+{
+"line": 7,
+"text": "So",
+"start": 54.573,
+"end": 54.773,
+"ph": "sˈəʊ"
+},
+{
+"line": 7,
+"text": "snow",
+"start": 54.773,
+"end": 54.973,
+"ph": "snˈəʊ"
+},
+{
+"line": 7,
+"text": "needs",
+"start": 54.973,
+"end": 55.453,
+"ph": "nˈiːdz"
+},
+{
+"line": 7,
+"text": "the",
+"start": 55.453,
+"end": 55.713,
+"ph": "ðə"
+},
+{
+"line": 7,
+"text": "right",
+"start": 55.713,
+"end": 55.893,
+"ph": "ɹˈaɪt"
+},
+{
+"line": 7,
+"text": "conditions—",
+"start": 55.893,
+"end": 56.353,
+"ph": "kəndˈɪʃənz"
+},
+{
+"line": 7,
+"text": "not",
+"start": 56.993,
+"end": 57.213,
+"ph": "nˈɒt"
+},
+{
+"line": 7,
+"text": "a",
+"start": 57.213,
+"end": 57.353,
+"ph": "ˈeɪ"
+},
+{
+"line": 7,
+"text": "European",
+"start": 57.353,
+"end": 57.733,
+"ph": "jˌʊəɹəpˈiən"
+},
+{
+"line": 7,
+"text": "address.",
+"start": 57.733,
+"end": 58.333,
+"ph": "ɐdɹˈɛs"
+},
+{
+"line": 7,
+"text": "Although",
+"start": 59.213,
+"end": 59.393,
+"ph": "ɔːlðˈəʊ"
+},
+{
+"line": 7,
+"text": "my",
+"start": 59.393,
+"end": 59.613,
+"ph": "mˈaɪ"
+},
+{
+"line": 7,
+"text": "boots",
+"start": 59.613,
+"end": 59.873,
+"ph": "bˈuːts"
+},
+{
+"line": 7,
+"text": "do",
+"start": 59.873,
+"end": 60.113,
+"ph": "dˈuː"
+},
+{
+"line": 7,
+"text": "appreciate",
+"start": 60.113,
+"end": 60.553,
+"ph": "ɐpɹˈiːʃɪˌeɪt"
+},
+{
+"line": 7,
+"text": "a",
+"start": 60.553,
+"end": 60.953,
+"ph": "ˈeɪ"
+},
+{
+"line": 7,
+"text": "proper",
+"start": 60.953,
+"end": 61.173,
+"ph": "pɹˈɒpə"
+},
+{
+"line": 7,
+"text": "snowy",
+"start": 61.173,
+"end": 61.613,
+"ph": "snˈəʊi"
+},
+{
+"line": 7,
+"text": "entrance.",
+"start": 61.613,
+"end": 62.173,
+"ph": "ˈɛntɹəns"
+},
+{
+"line": 8,
+"text": "Next",
+"start": 64.001,
+"end": 64.181,
+"ph": "nˈɛkst"
+},
+{
+"line": 8,
+"text": "question:",
+"start": 64.181,
+"end": 64.721,
+"ph": "kwˈɛstʃən"
+},
+{
+"line": 8,
+"text": "why",
+"start": 65.021,
+"end": 65.241,
+"ph": "wˈaɪ"
+},
+{
+"line": 8,
+"text": "are",
+"start": 65.241,
+"end": 65.381,
+"ph": "ɑː"
+},
+{
+"line": 8,
+"text": "roads",
+"start": 65.381,
+"end": 65.661,
+"ph": "ɹˈəʊdz"
+},
+{
+"line": 8,
+"text": "black?",
+"start": 65.661,
+"end": 66.081,
+"ph": "blˈak"
+},
+{
+"line": 8,
+"text": "I'm",
+"start": 66.701,
+"end": 66.841,
+"ph": "aɪm"
+},
+{
+"line": 8,
+"text": "Santa,",
+"start": 66.841,
+"end": 67.121,
+"ph": "sˈantə"
+},
+{
+"line": 8,
+"text": "and",
+"start": 67.121,
+"end": 67.601,
+"ph": "and"
+},
+{
+"line": 8,
+"text": "this",
+"start": 67.601,
+"end": 67.761,
+"ph": "ðˈɪs"
+},
+{
+"line": 8,
+"text": "is",
+"start": 67.761,
+"end": 67.981,
+"ph": "ɪz"
+},
+{
+"line": 8,
+"text": "Santa",
+"start": 67.981,
+"end": 68.261,
+"ph": "sˈantə"
+},
+{
+"line": 8,
+"text": "Explained.",
+"start": 68.261,
+"end": 69.061,
+"ph": "ɛksplˈeɪnd"
+}
+]

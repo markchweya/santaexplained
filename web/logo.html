@@ -1,0 +1,14 @@
+<!doctype html><html><head><style>body{margin:0}#w{position:relative;width:1600px;height:1600px;background:radial-gradient(circle at 50% 42%,#ffd98a 0%,#f2a23c 28%,#b3262b 62%,#6d1220 100%)}canvas{position:absolute;inset:0}</style>
+<script type="importmap">{"imports":{"three":"/node_modules/three/build/three.module.js","three/addons/":"/node_modules/three/examples/jsm/"}}</script></head>
+<body><div id="w"><canvas id="c" width="1600" height="1600"></canvas></div><script type="module">
+import * as THREE from 'three'; import {RoomEnvironment} from 'three/addons/environments/RoomEnvironment.js';
+import {buildSanta} from './santa.js';
+const r=new THREE.WebGLRenderer({canvas:c,antialias:true,alpha:true,preserveDrawingBuffer:true}); r.toneMapping=THREE.ACESFilmicToneMapping; r.toneMappingExposure=1.0; r.shadowMap.enabled=true;
+const sc=new THREE.Scene();
+sc.environment=new THREE.PMREMGenerator(r).fromScene(new RoomEnvironment(),0.04).texture; sc.environmentIntensity=0.35;
+sc.add(new THREE.HemisphereLight(0xcfd8ff,0x664455,1.1)); const d=new THREE.DirectionalLight(0xfff0dd,2.3); d.position.set(2,3.5,5); d.castShadow=true; sc.add(d);
+const rim=new THREE.DirectionalLight(0xffc070,2.2); rim.position.set(-3,2.5,-3); sc.add(rim);
+const s=buildSanta(); s.apply({pos:[0,0,0],rotY:0.12,hip:[0,0,0],lean:[0,0,0],belly:1,head:[-0.12,0.02,0.06],eye:[0,0],blink:0,wide:0.25,browL:0.7,browR:0.25,browIn:0,smile:1,mouth:{open:0.35,wide:0.6,round:0,fv:0},sway:[0,0],bootR:[0,0,0],bootL:[0,0,0],
+ R:{pos:[-0.56,0.2,0.1],f:[0,-1,0.1],n:[1,0,0],curl:[.4,.5,.5,.5,.5]},L:{pos:[0.56,0.2,0.1],f:[0,-1,0.1],n:[-1,0,0],curl:[.4,.5,.5,.5,.5]}}); sc.add(s.root);
+const q=new URLSearchParams(location.search); const cam=new THREE.PerspectiveCamera(24,1,0.1,100); cam.position.set(0,+(q.get('y')||1.62),+(q.get('z')||4.3)); cam.lookAt(0,+(q.get('y')||1.62),0); r.render(sc,cam); window.done=1;
+</script></body></html>
