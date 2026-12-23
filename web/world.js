@@ -379,3 +379,4 @@ export function buildLandscape(kind) {
     put(40, [-30, 8], (x, y, z, r) => { const m = mesh(sph, snowM, [x, y, z], scene, false); m.scale.set(2 + r() * 3, 0.12 + r() * 0.15, 0.5 + r() * 0.6); m.rotation.y = 0.3; }); }
   return { scene, H };
 }
+export { mat, mesh, skyDome, softTex, cloudTex, woodTex };

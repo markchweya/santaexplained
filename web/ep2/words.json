@@ -1,0 +1,1171 @@
+[
+{
+"line": 1,
+"text": "Why",
+"start": 2.3,
+"end": 2.48,
+"ph": "wˈaɪ"
+},
+{
+"line": 1,
+"text": "are",
+"start": 2.48,
+"end": 2.62,
+"ph": "ɑː"
+},
+{
+"line": 1,
+"text": "so",
+"start": 2.62,
+"end": 2.84,
+"ph": "sˈəʊ"
+},
+{
+"line": 1,
+"text": "many",
+"start": 2.84,
+"end": 3.12,
+"ph": "mˈɛni"
+},
+{
+"line": 1,
+"text": "roads",
+"start": 3.12,
+"end": 3.44,
+"ph": "ɹˈəʊdz"
+},
+{
+"line": 1,
+"text": "black?",
+"start": 3.44,
+"end": 3.94,
+"ph": "blˈak"
+},
+{
+"line": 1,
+"text": "Did",
+"start": 4.48,
+"end": 4.54,
+"ph": "dˈɪd"
+},
+{
+"line": 1,
+"text": "somebody",
+"start": 4.54,
+"end": 4.82,
+"ph": "sˈʌmbɒdi"
+},
+{
+"line": 1,
+"text": "forget",
+"start": 4.82,
+"end": 5.3,
+"ph": "fəɡˈɛt"
+},
+{
+"line": 1,
+"text": "to",
+"start": 5.3,
+"end": 5.48,
+"ph": "tuː"
+},
+{
+"line": 1,
+"text": "order",
+"start": 5.48,
+"end": 5.7,
+"ph": "ˈɔːdə"
+},
+{
+"line": 1,
+"text": "the",
+"start": 5.7,
+"end": 5.92,
+"ph": "ðə"
+},
+{
+"line": 1,
+"text": "other",
+"start": 5.92,
+"end": 6.12,
+"ph": "ˈʌðə"
+},
+{
+"line": 1,
+"text": "colours?",
+"start": 6.12,
+"end": 6.4,
+"ph": "kˈʌləz"
+},
+{
+"line": 2,
+"text": "Many",
+"start": 8.644,
+"end": 8.884,
+"ph": "mˈɛni"
+},
+{
+"line": 2,
+"text": "roads",
+"start": 8.884,
+"end": 9.184,
+"ph": "ɹˈəʊdz"
+},
+{
+"line": 2,
+"text": "are",
+"start": 9.184,
+"end": 9.484,
+"ph": "ɑː"
+},
+{
+"line": 2,
+"text": "made",
+"start": 9.484,
+"end": 9.664,
+"ph": "mˈeɪd"
+},
+{
+"line": 2,
+"text": "from",
+"start": 9.664,
+"end": 9.904,
+"ph": "fɹɒm"
+},
+{
+"line": 2,
+"text": "asphalt:",
+"start": 9.904,
+"end": 10.164,
+"ph": "ˈasfɒlt"
+},
+{
+"line": 2,
+"text": "a",
+"start": 11.024,
+"end": 11.084,
+"ph": "ˈeɪ"
+},
+{
+"line": 2,
+"text": "mixture",
+"start": 11.084,
+"end": 11.344,
+"ph": "mˈɪkstʃə"
+},
+{
+"line": 2,
+"text": "of",
+"start": 11.344,
+"end": 11.604,
+"ph": "ɒv"
+},
+{
+"line": 2,
+"text": "stones,",
+"start": 11.604,
+"end": 12.124,
+"ph": "stˈəʊnz"
+},
+{
+"line": 2,
+"text": "sand,",
+"start": 12.444,
+"end": 12.664,
+"ph": "sˈand"
+},
+{
+"line": 2,
+"text": "and",
+"start": 12.664,
+"end": 13.364,
+"ph": "and"
+},
+{
+"line": 2,
+"text": "a",
+"start": 13.364,
+"end": 13.424,
+"ph": "ˈeɪ"
+},
+{
+"line": 2,
+"text": "sticky",
+"start": 13.424,
+"end": 13.664,
+"ph": "stˈɪki"
+},
+{
+"line": 2,
+"text": "binder",
+"start": 13.664,
+"end": 14.124,
+"ph": "bˈaɪndə"
+},
+{
+"line": 2,
+"text": "called",
+"start": 14.124,
+"end": 14.484,
+"ph": "kˈɔːld"
+},
+{
+"line": 2,
+"text": "bitumen.",
+"start": 14.484,
+"end": 15.004,
+"ph": "bˈɪtʃuːmən"
+},
+{
+"line": 3,
+"text": "Those",
+"start": 16.321,
+"end": 16.501,
+"ph": "ðˈəʊz"
+},
+{
+"line": 3,
+"text": "stones",
+"start": 16.501,
+"end": 16.761,
+"ph": "stˈəʊnz"
+},
+{
+"line": 3,
+"text": "help",
+"start": 16.761,
+"end": 17.281,
+"ph": "hˈɛlp"
+},
+{
+"line": 3,
+"text": "carry",
+"start": 17.281,
+"end": 17.701,
+"ph": "kˈaɹi"
+},
+{
+"line": 3,
+"text": "the",
+"start": 17.701,
+"end": 17.901,
+"ph": "ðə"
+},
+{
+"line": 3,
+"text": "load.",
+"start": 17.901,
+"end": 18.181,
+"ph": "lˈəʊd"
+},
+{
+"line": 3,
+"text": "The",
+"start": 18.961,
+"end": 18.961,
+"ph": "ðə"
+},
+{
+"line": 3,
+"text": "bitumen",
+"start": 18.961,
+"end": 19.341,
+"ph": "bˈɪtʃuːmən"
+},
+{
+"line": 3,
+"text": "coats",
+"start": 19.341,
+"end": 19.661,
+"ph": "kˈəʊts"
+},
+{
+"line": 3,
+"text": "them",
+"start": 19.661,
+"end": 20.041,
+"ph": "ðˌɛm"
+},
+{
+"line": 3,
+"text": "and",
+"start": 20.041,
+"end": 20.421,
+"ph": "and"
+},
+{
+"line": 3,
+"text": "helps",
+"start": 20.421,
+"end": 20.621,
+"ph": "hˈɛlps"
+},
+{
+"line": 3,
+"text": "hold",
+"start": 20.621,
+"end": 21.041,
+"ph": "hˈəʊld"
+},
+{
+"line": 3,
+"text": "the",
+"start": 21.041,
+"end": 21.181,
+"ph": "ðə"
+},
+{
+"line": 3,
+"text": "mixture",
+"start": 21.181,
+"end": 21.401,
+"ph": "mˈɪkstʃə"
+},
+{
+"line": 3,
+"text": "together.",
+"start": 21.401,
+"end": 21.941,
+"ph": "təɡˈɛðə"
+},
+{
+"line": 4,
+"text": "And",
+"start": 22.809,
+"end": 22.909,
+"ph": "and"
+},
+{
+"line": 4,
+"text": "here's",
+"start": 22.909,
+"end": 23.269,
+"ph": "hˈiəz"
+},
+{
+"line": 4,
+"text": "the",
+"start": 23.269,
+"end": 23.389,
+"ph": "ðə"
+},
+{
+"line": 4,
+"text": "answer:",
+"start": 23.389,
+"end": 23.769,
+"ph": "ˈansə"
+},
+{
+"line": 4,
+"text": "bitumen",
+"start": 24.389,
+"end": 24.589,
+"ph": "bˈɪtʃuːmən"
+},
+{
+"line": 4,
+"text": "is",
+"start": 24.589,
+"end": 24.889,
+"ph": "ɪz"
+},
+{
+"line": 4,
+"text": "naturally",
+"start": 24.889,
+"end": 25.349,
+"ph": "nˈatʃəɹəli"
+},
+{
+"line": 4,
+"text": "very",
+"start": 25.349,
+"end": 25.669,
+"ph": "vˈɛɹi"
+},
+{
+"line": 4,
+"text": "dark.",
+"start": 25.669,
+"end": 26.149,
+"ph": "dˈɑːk"
+},
+{
+"line": 4,
+"text": "When",
+"start": 26.909,
+"end": 26.909,
+"ph": "wˌɛn"
+},
+{
+"line": 4,
+"text": "it",
+"start": 26.909,
+"end": 27.009,
+"ph": "ɪt"
+},
+{
+"line": 4,
+"text": "coats",
+"start": 27.009,
+"end": 27.209,
+"ph": "kˈəʊts"
+},
+{
+"line": 4,
+"text": "the",
+"start": 27.209,
+"end": 27.469,
+"ph": "ðə"
+},
+{
+"line": 4,
+"text": "stones,",
+"start": 27.469,
+"end": 27.829,
+"ph": "stˈəʊnz"
+},
+{
+"line": 4,
+"text": "fresh",
+"start": 28.269,
+"end": 28.549,
+"ph": "fɹˈɛʃ"
+},
+{
+"line": 4,
+"text": "asphalt",
+"start": 28.549,
+"end": 28.889,
+"ph": "ˈasfɒlt"
+},
+{
+"line": 4,
+"text": "looks",
+"start": 28.889,
+"end": 29.409,
+"ph": "lˈʊks"
+},
+{
+"line": 4,
+"text": "almost",
+"start": 29.409,
+"end": 29.829,
+"ph": "ˈɔːlməʊst"
+},
+{
+"line": 4,
+"text": "black.",
+"start": 29.829,
+"end": 30.249,
+"ph": "blˈak"
+},
+{
+"line": 5,
+"text": "So",
+"start": 32.996,
+"end": 33.116,
+"ph": "sˈəʊ"
+},
+{
+"line": 5,
+"text": "the",
+"start": 33.116,
+"end": 33.236,
+"ph": "ðə"
+},
+{
+"line": 5,
+"text": "colour",
+"start": 33.236,
+"end": 33.476,
+"ph": "kˈʌlə"
+},
+{
+"line": 5,
+"text": "comes",
+"start": 33.476,
+"end": 33.836,
+"ph": "kˈʌmz"
+},
+{
+"line": 5,
+"text": "from",
+"start": 33.836,
+"end": 34.116,
+"ph": "fɹɒm"
+},
+{
+"line": 5,
+"text": "the",
+"start": 34.116,
+"end": 34.256,
+"ph": "ðə"
+},
+{
+"line": 5,
+"text": "material",
+"start": 34.256,
+"end": 34.696,
+"ph": "mətˈiəɹiəl"
+},
+{
+"line": 5,
+"text": "itself.",
+"start": 34.696,
+"end": 35.176,
+"ph": "ɪtsˈɛlf"
+},
+{
+"line": 5,
+"text": "The",
+"start": 35.996,
+"end": 36.096,
+"ph": "ðə"
+},
+{
+"line": 5,
+"text": "road",
+"start": 36.096,
+"end": 36.336,
+"ph": "ɹˈəʊd"
+},
+{
+"line": 5,
+"text": "hasn't",
+"start": 36.336,
+"end": 36.896,
+"ph": "hˈazənt"
+},
+{
+"line": 5,
+"text": "simply",
+"start": 36.896,
+"end": 37.196,
+"ph": "sˈɪmpli"
+},
+{
+"line": 5,
+"text": "been",
+"start": 37.196,
+"end": 37.436,
+"ph": "bˌiːn"
+},
+{
+"line": 5,
+"text": "painted",
+"start": 37.436,
+"end": 37.876,
+"ph": "pˈeɪntɪd"
+},
+{
+"line": 5,
+"text": "black.",
+"start": 37.876,
+"end": 38.256,
+"ph": "blˈak"
+},
+{
+"line": 6,
+"text": "During",
+"start": 40.807,
+"end": 41.027,
+"ph": "djˈʊəɹɪŋ"
+},
+{
+"line": 6,
+"text": "construction,",
+"start": 41.027,
+"end": 41.427,
+"ph": "kənstɹˈʌkʃən"
+},
+{
+"line": 6,
+"text": "a",
+"start": 42.207,
+"end": 42.227,
+"ph": "ˈeɪ"
+},
+{
+"line": 6,
+"text": "roller",
+"start": 42.227,
+"end": 42.487,
+"ph": "ɹˈəʊlə"
+},
+{
+"line": 6,
+"text": "compacts",
+"start": 42.487,
+"end": 43.107,
+"ph": "kəmpˈakts"
+},
+{
+"line": 6,
+"text": "the",
+"start": 43.107,
+"end": 43.327,
+"ph": "ðə"
+},
+{
+"line": 6,
+"text": "mixture",
+"start": 43.327,
+"end": 43.587,
+"ph": "mˈɪkstʃə"
+},
+{
+"line": 6,
+"text": "into",
+"start": 43.587,
+"end": 44.127,
+"ph": "ˌɪntʊ"
+},
+{
+"line": 6,
+"text": "a",
+"start": 44.127,
+"end": 44.247,
+"ph": "ˈeɪ"
+},
+{
+"line": 6,
+"text": "firm",
+"start": 44.247,
+"end": 44.527,
+"ph": "fˈɜːm"
+},
+{
+"line": 6,
+"text": "surface.",
+"start": 44.527,
+"end": 45.067,
+"ph": "sˈɜːfɪs"
+},
+{
+"line": 6,
+"text": "Its",
+"start": 45.967,
+"end": 46.007,
+"ph": "ɪts"
+},
+{
+"line": 6,
+"text": "dark",
+"start": 46.007,
+"end": 46.287,
+"ph": "dˈɑːk"
+},
+{
+"line": 6,
+"text": "colour",
+"start": 46.287,
+"end": 46.727,
+"ph": "kˈʌlə"
+},
+{
+"line": 6,
+"text": "isn't",
+"start": 46.727,
+"end": 47.107,
+"ph": "ˈɪzənt"
+},
+{
+"line": 6,
+"text": "added",
+"start": 47.107,
+"end": 47.447,
+"ph": "ˈadɪd"
+},
+{
+"line": 6,
+"text": "by",
+"start": 47.447,
+"end": 47.707,
+"ph": "bˈaɪ"
+},
+{
+"line": 6,
+"text": "the",
+"start": 47.707,
+"end": 47.827,
+"ph": "ðə"
+},
+{
+"line": 6,
+"text": "roller.",
+"start": 47.827,
+"end": 48.067,
+"ph": "ɹˈəʊlə"
+},
+{
+"line": 7,
+"text": "But",
+"start": 50.223,
+"end": 50.323,
+"ph": "bˌʌt"
+},
+{
+"line": 7,
+"text": "roads",
+"start": 50.323,
+"end": 50.563,
+"ph": "ɹˈəʊdz"
+},
+{
+"line": 7,
+"text": "aren't",
+"start": 50.563,
+"end": 51.103,
+"ph": "ˈɑːnt"
+},
+{
+"line": 7,
+"text": "all",
+"start": 51.103,
+"end": 51.283,
+"ph": "ˈɔːl"
+},
+{
+"line": 7,
+"text": "black.",
+"start": 51.283,
+"end": 51.583,
+"ph": "blˈak"
+},
+{
+"line": 7,
+"text": "Some",
+"start": 52.423,
+"end": 52.423,
+"ph": "sˌʌm"
+},
+{
+"line": 7,
+"text": "use",
+"start": 52.423,
+"end": 52.623,
+"ph": "jˈuːs"
+},
+{
+"line": 7,
+"text": "concrete,",
+"start": 52.623,
+"end": 52.943,
+"ph": "kˈɒŋkɹiːt"
+},
+{
+"line": 7,
+"text": "and",
+"start": 53.803,
+"end": 53.803,
+"ph": "and"
+},
+{
+"line": 7,
+"text": "older",
+"start": 53.803,
+"end": 54.023,
+"ph": "ˈəʊldə"
+},
+{
+"line": 7,
+"text": "asphalt",
+"start": 54.023,
+"end": 54.383,
+"ph": "ˈasfɒlt"
+},
+{
+"line": 7,
+"text": "often",
+"start": 54.383,
+"end": 55.003,
+"ph": "ˈɒfən"
+},
+{
+"line": 7,
+"text": "looks",
+"start": 55.003,
+"end": 55.203,
+"ph": "lˈʊks"
+},
+{
+"line": 7,
+"text": "greyer",
+"start": 55.203,
+"end": 55.583,
+"ph": "ɡɹˈeɪə"
+},
+{
+"line": 7,
+"text": "as",
+"start": 55.583,
+"end": 55.863,
+"ph": "az"
+},
+{
+"line": 7,
+"text": "it",
+"start": 55.863,
+"end": 55.943,
+"ph": "ɪt"
+},
+{
+"line": 7,
+"text": "weathers",
+"start": 55.943,
+"end": 56.423,
+"ph": "wˈɛðəz"
+},
+{
+"line": 7,
+"text": "and",
+"start": 56.423,
+"end": 56.783,
+"ph": "and"
+},
+{
+"line": 7,
+"text": "more",
+"start": 56.783,
+"end": 56.963,
+"ph": "mˈɔː"
+},
+{
+"line": 7,
+"text": "stone",
+"start": 56.963,
+"end": 57.343,
+"ph": "stˈəʊn"
+},
+{
+"line": 7,
+"text": "becomes",
+"start": 57.343,
+"end": 57.843,
+"ph": "bɪkˈʌmz"
+},
+{
+"line": 7,
+"text": "visible.",
+"start": 57.843,
+"end": 58.263,
+"ph": "vˈɪzɪbəl"
+},
+{
+"line": 8,
+"text": "Dark",
+"start": 59.871,
+"end": 60.071,
+"ph": "dˈɑːk"
+},
+{
+"line": 8,
+"text": "asphalt",
+"start": 60.071,
+"end": 60.411,
+"ph": "ˈasfɒlt"
+},
+{
+"line": 8,
+"text": "also",
+"start": 60.411,
+"end": 61.111,
+"ph": "ˈɔːlsəʊ"
+},
+{
+"line": 8,
+"text": "absorbs",
+"start": 61.111,
+"end": 61.391,
+"ph": "ɐbsˈɔːbz"
+},
+{
+"line": 8,
+"text": "plenty",
+"start": 61.391,
+"end": 61.931,
+"ph": "plˈɛnti"
+},
+{
+"line": 8,
+"text": "of",
+"start": 61.931,
+"end": 62.171,
+"ph": "ɒv"
+},
+{
+"line": 8,
+"text": "sunlight,",
+"start": 62.171,
+"end": 62.491,
+"ph": "sˈʌnlaɪt"
+},
+{
+"line": 8,
+"text": "which",
+"start": 63.111,
+"end": 63.211,
+"ph": "wˈɪtʃ"
+},
+{
+"line": 8,
+"text": "helps",
+"start": 63.211,
+"end": 63.431,
+"ph": "hˈɛlps"
+},
+{
+"line": 8,
+"text": "it",
+"start": 63.431,
+"end": 63.671,
+"ph": "ɪt"
+},
+{
+"line": 8,
+"text": "heat",
+"start": 63.671,
+"end": 63.871,
+"ph": "hˈiːt"
+},
+{
+"line": 8,
+"text": "up.",
+"start": 63.871,
+"end": 64.131,
+"ph": "ˈʌp"
+},
+{
+"line": 8,
+"text": "That's",
+"start": 64.851,
+"end": 65.031,
+"ph": "ðˈats"
+},
+{
+"line": 8,
+"text": "one",
+"start": 65.031,
+"end": 65.211,
+"ph": "wˌɒn"
+},
+{
+"line": 8,
+"text": "reason",
+"start": 65.211,
+"end": 65.531,
+"ph": "ɹˈiːzən"
+},
+{
+"line": 8,
+"text": "summer",
+"start": 65.531,
+"end": 65.971,
+"ph": "sˈʌmə"
+},
+{
+"line": 8,
+"text": "roads",
+"start": 65.971,
+"end": 66.411,
+"ph": "ɹˈəʊdz"
+},
+{
+"line": 8,
+"text": "can",
+"start": 66.411,
+"end": 66.731,
+"ph": "kˈan"
+},
+{
+"line": 8,
+"text": "feel",
+"start": 66.731,
+"end": 66.991,
+"ph": "fˈiːl"
+},
+{
+"line": 8,
+"text": "so",
+"start": 66.991,
+"end": 67.231,
+"ph": "sˈəʊ"
+},
+{
+"line": 8,
+"text": "hot.",
+"start": 67.231,
+"end": 67.611,
+"ph": "hˈɒt"
+},
+{
+"line": 9,
+"text": "So,",
+"start": 69.249,
+"end": 69.429,
+"ph": "sˈəʊ"
+},
+{
+"line": 9,
+"text": "black",
+"start": 69.429,
+"end": 69.729,
+"ph": "blˈak"
+},
+{
+"line": 9,
+"text": "roads:",
+"start": 69.729,
+"end": 70.109,
+"ph": "ɹˈəʊdz"
+},
+{
+"line": 9,
+"text": "mostly",
+"start": 70.529,
+"end": 70.969,
+"ph": "mˈəʊstli"
+},
+{
+"line": 9,
+"text": "a",
+"start": 70.969,
+"end": 71.149,
+"ph": "ˈeɪ"
+},
+{
+"line": 9,
+"text": "materials",
+"start": 71.149,
+"end": 71.429,
+"ph": "mətˈiəɹiəlz"
+},
+{
+"line": 9,
+"text": "story.",
+"start": 71.429,
+"end": 72.029,
+"ph": "stˈɔːɹi"
+},
+{
+"line": 9,
+"text": "My",
+"start": 72.889,
+"end": 72.969,
+"ph": "mˈaɪ"
+},
+{
+"line": 9,
+"text": "red",
+"start": 72.969,
+"end": 73.169,
+"ph": "ɹˈɛd"
+},
+{
+"line": 9,
+"text": "suit,",
+"start": 73.169,
+"end": 73.509,
+"ph": "sˈuːt"
+},
+{
+"line": 9,
+"text": "however,",
+"start": 73.569,
+"end": 73.929,
+"ph": "haʊˈɛvə"
+},
+{
+"line": 9,
+"text": "was",
+"start": 74.289,
+"end": 74.489,
+"ph": "wɒz"
+},
+{
+"line": 9,
+"text": "absolutely",
+"start": 74.489,
+"end": 75.029,
+"ph": "ˌabsəlˈuːtli"
+},
+{
+"line": 9,
+"text": "a",
+"start": 75.029,
+"end": 75.369,
+"ph": "ˈeɪ"
+},
+{
+"line": 9,
+"text": "fashion",
+"start": 75.369,
+"end": 75.589,
+"ph": "fˈaʃən"
+},
+{
+"line": 9,
+"text": "decision.",
+"start": 75.589,
+"end": 76.189,
+"ph": "dɪsˈɪʒən"
+},
+{
+"line": 10,
+"text": "Next:",
+"start": 78.874,
+"end": 79.194,
+"ph": "nˈɛkst"
+},
+{
+"line": 10,
+"text": "why",
+"start": 79.454,
+"end": 79.554,
+"ph": "wˈaɪ"
+},
+{
+"line": 10,
+"text": "is",
+"start": 79.554,
+"end": 79.774,
+"ph": "ɪz"
+},
+{
+"line": 10,
+"text": "the",
+"start": 79.774,
+"end": 79.914,
+"ph": "ðə"
+},
+{
+"line": 10,
+"text": "sky",
+"start": 79.914,
+"end": 80.194,
+"ph": "skˈaɪ"
+},
+{
+"line": 10,
+"text": "blue?",
+"start": 80.194,
+"end": 80.634,
+"ph": "blˈuː"
+},
+{
+"line": 10,
+"text": "Santa",
+"start": 81.134,
+"end": 81.274,
+"ph": "sˈantə"
+},
+{
+"line": 10,
+"text": "Explained.",
+"start": 81.274,
+"end": 81.854,
+"ph": "ɛksplˈeɪnd"
+}
+]
