@@ -174,7 +174,7 @@ function pose(t) {
     p.smile = K(t, [[S[6], 0.35], [tEnd, 0.5], [tEnd + 0.4, 0.8]]);
     p.blink = blinkAt(t, [tBut - 0.24, tAll + 0.25, tOld - 0.3, tAs + 0.2, tEnd + 0.3]);
   } else if (t >= S[7] && t < S[8]) { // ---- 8 the warm road: shading his eyes
-    p.pos = [...C]; const t0 = tHeatCut, tEnd = LE[7];
+    p.pos = t < tHeatCut ? [...A] : [...C]; const t0 = tHeatCut, tEnd = LE[7];   // Santa waits off-camera during the road close-up
     const shade = { pos: [-0.24, 1.25, 0.4], f: [0.95, 0.12, 0.22], n: [0, -1, 0.25], curl: [0.2, 0.05, 0.05, 0.05, 0.08], pole: [-1, -0.2, -0.2] };
     p.R = K(t, [[t0, shade], [W(8, 'summer') + 0.15, shade], [W(8, 'feel') + 0.2, RREST]]);
     p.head = K(t, [[t0, [-0.5, -0.3, 0]], [W(8, 'summer') + 0.2, [-0.5, -0.3, 0]], [W(8, 'feel'), [-0.05, 0, 0]], [tEnd + 0.6, [0, 0, 0]]]);
