@@ -13,9 +13,11 @@ out/*
 !out/description_ep5.txt
 !out/description_ep6.txt
 !out/description_ep7.txt
+!out/description_pop.txt
 !out/description.txt
 
 # Never commit credentials
 *.env
 tokens.json
 client_secret.json
+__pycache__/
