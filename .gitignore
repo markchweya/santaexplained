@@ -11,6 +11,8 @@ out/*
 !out/description_ep3.txt
 !out/description_ep4.txt
 !out/description_ep5.txt
+!out/description_ep6.txt
+!out/description_ep7.txt
 !out/description.txt
 
 # Never commit credentials

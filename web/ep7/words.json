@@ -1,0 +1,464 @@
+[
+{
+"line": 1,
+"text": "A",
+"start": 1.2,
+"end": 1.3,
+"ph": "ˈeɪ"
+},
+{
+"line": 1,
+"text": "finger",
+"start": 1.3,
+"end": 1.7,
+"ph": "fˈɪŋɡə"
+},
+{
+"line": 1,
+"text": "touches",
+"start": 1.7,
+"end": 2.14,
+"ph": "tˈʌtʃɪz"
+},
+{
+"line": 1,
+"text": "a",
+"start": 2.14,
+"end": 2.42,
+"ph": "ˈeɪ"
+},
+{
+"line": 1,
+"text": "soap",
+"start": 2.42,
+"end": 2.66,
+"ph": "sˈəʊp"
+},
+{
+"line": 1,
+"text": "film,",
+"start": 2.66,
+"end": 3.12,
+"ph": "fˈɪlm"
+},
+{
+"line": 1,
+"text": "and",
+"start": 3.12,
+"end": 3.6,
+"ph": "and"
+},
+{
+"line": 1,
+"text": "pop.",
+"start": 3.6,
+"end": 3.94,
+"ph": "pˈɒp"
+},
+{
+"line": 1,
+"text": "But",
+"start": 4.54,
+"end": 4.72,
+"ph": "bˌʌt"
+},
+{
+"line": 1,
+"text": "does",
+"start": 4.72,
+"end": 4.86,
+"ph": "dˈʌz"
+},
+{
+"line": 1,
+"text": "that",
+"start": 4.86,
+"end": 5.04,
+"ph": "ðˈat"
+},
+{
+"line": 1,
+"text": "always",
+"start": 5.04,
+"end": 5.4,
+"ph": "ˈɔːlweɪz"
+},
+{
+"line": 1,
+"text": "happen?",
+"start": 5.4,
+"end": 5.82,
+"ph": "hˈapən"
+},
+{
+"line": 2,
+"text": "A",
+"start": 9.092,
+"end": 9.192,
+"ph": "ˈeɪ"
+},
+{
+"line": 2,
+"text": "dry",
+"start": 9.192,
+"end": 9.472,
+"ph": "dɹˈaɪ"
+},
+{
+"line": 2,
+"text": "object",
+"start": 9.472,
+"end": 9.992,
+"ph": "ˈɒbdʒɛkt"
+},
+{
+"line": 2,
+"text": "can",
+"start": 9.992,
+"end": 10.512,
+"ph": "kˈan"
+},
+{
+"line": 2,
+"text": "disrupt",
+"start": 10.512,
+"end": 10.892,
+"ph": "dɪsɹˈʌpt"
+},
+{
+"line": 2,
+"text": "the",
+"start": 10.892,
+"end": 11.252,
+"ph": "ðə"
+},
+{
+"line": 2,
+"text": "film.",
+"start": 11.252,
+"end": 11.512,
+"ph": "fˈɪlm"
+},
+{
+"line": 2,
+"text": "Now",
+"start": 12.352,
+"end": 12.532,
+"ph": "nˈaʊ"
+},
+{
+"line": 2,
+"text": "wet",
+"start": 12.532,
+"end": 12.772,
+"ph": "wˈɛt"
+},
+{
+"line": 2,
+"text": "the",
+"start": 12.772,
+"end": 12.972,
+"ph": "ðə"
+},
+{
+"line": 2,
+"text": "finger",
+"start": 12.972,
+"end": 13.412,
+"ph": "fˈɪŋɡə"
+},
+{
+"line": 2,
+"text": "with",
+"start": 13.412,
+"end": 13.872,
+"ph": "wɪð"
+},
+{
+"line": 2,
+"text": "the",
+"start": 13.872,
+"end": 14.012,
+"ph": "ðə"
+},
+{
+"line": 2,
+"text": "same",
+"start": 14.012,
+"end": 14.352,
+"ph": "sˈeɪm"
+},
+{
+"line": 2,
+"text": "bubble",
+"start": 14.352,
+"end": 14.712,
+"ph": "bˈʌbəl"
+},
+{
+"line": 2,
+"text": "solution.",
+"start": 14.712,
+"end": 15.372,
+"ph": "səlˈuːʃən"
+},
+{
+"line": 3,
+"text": "A",
+"start": 21.927,
+"end": 22.007,
+"ph": "ˈeɪ"
+},
+{
+"line": 3,
+"text": "properly",
+"start": 22.007,
+"end": 22.327,
+"ph": "pɹˈɒpəli"
+},
+{
+"line": 3,
+"text": "wetted",
+"start": 22.327,
+"end": 22.827,
+"ph": "wˈɛtɪd"
+},
+{
+"line": 3,
+"text": "surface",
+"start": 22.827,
+"end": 23.287,
+"ph": "sˈɜːfɪs"
+},
+{
+"line": 3,
+"text": "can",
+"start": 23.287,
+"end": 23.767,
+"ph": "kˈan"
+},
+{
+"line": 3,
+"text": "stay",
+"start": 23.767,
+"end": 24.067,
+"ph": "stˈeɪ"
+},
+{
+"line": 3,
+"text": "continuous",
+"start": 24.067,
+"end": 24.727,
+"ph": "kəntˈɪnjuːəs"
+},
+{
+"line": 3,
+"text": "with",
+"start": 24.727,
+"end": 25.027,
+"ph": "wɪð"
+},
+{
+"line": 3,
+"text": "the",
+"start": 25.027,
+"end": 25.127,
+"ph": "ðə"
+},
+{
+"line": 3,
+"text": "film,",
+"start": 25.127,
+"end": 25.467,
+"ph": "fˈɪlm"
+},
+{
+"line": 3,
+"text": "allowing",
+"start": 26.127,
+"end": 26.447,
+"ph": "ɐlˈaʊɪŋ"
+},
+{
+"line": 3,
+"text": "careful",
+"start": 26.447,
+"end": 26.907,
+"ph": "kˈeəfəl"
+},
+{
+"line": 3,
+"text": "contact",
+"start": 26.907,
+"end": 27.707,
+"ph": "kˈɒntakt"
+},
+{
+"line": 3,
+"text": "without",
+"start": 27.707,
+"end": 28.327,
+"ph": "wɪðˈaʊt"
+},
+{
+"line": 3,
+"text": "an",
+"start": 28.327,
+"end": 28.587,
+"ph": "an"
+},
+{
+"line": 3,
+"text": "immediate",
+"start": 28.587,
+"end": 28.927,
+"ph": "ɪmˈiːdɪət"
+},
+{
+"line": 3,
+"text": "pop.",
+"start": 28.927,
+"end": 29.347,
+"ph": "pˈɒp"
+},
+{
+"line": 4,
+"text": "It",
+"start": 34.692,
+"end": 34.792,
+"ph": "ɪt"
+},
+{
+"line": 4,
+"text": "still",
+"start": 34.792,
+"end": 35.072,
+"ph": "stˈɪl"
+},
+{
+"line": 4,
+"text": "takes",
+"start": 35.072,
+"end": 35.532,
+"ph": "tˈeɪks"
+},
+{
+"line": 4,
+"text": "care.",
+"start": 35.532,
+"end": 35.872,
+"ph": "kˈeə"
+},
+{
+"line": 4,
+"text": "The",
+"start": 36.552,
+"end": 36.552,
+"ph": "ðə"
+},
+{
+"line": 4,
+"text": "condition",
+"start": 36.552,
+"end": 36.872,
+"ph": "kəndˈɪʃən"
+},
+{
+"line": 4,
+"text": "of",
+"start": 36.872,
+"end": 37.232,
+"ph": "ɒv"
+},
+{
+"line": 4,
+"text": "what",
+"start": 37.232,
+"end": 37.432,
+"ph": "wˌɒt"
+},
+{
+"line": 4,
+"text": "touches",
+"start": 37.432,
+"end": 37.852,
+"ph": "tˈʌtʃɪz"
+},
+{
+"line": 4,
+"text": "the",
+"start": 37.852,
+"end": 38.132,
+"ph": "ðə"
+},
+{
+"line": 4,
+"text": "film",
+"start": 38.132,
+"end": 38.332,
+"ph": "fˈɪlm"
+},
+{
+"line": 4,
+"text": "matters,",
+"start": 38.332,
+"end": 38.832,
+"ph": "mˈatəz"
+},
+{
+"line": 4,
+"text": "not",
+"start": 39.332,
+"end": 39.452,
+"ph": "nˈɒt"
+},
+{
+"line": 4,
+"text": "simply",
+"start": 39.452,
+"end": 39.852,
+"ph": "sˈɪmpli"
+},
+{
+"line": 4,
+"text": "whether",
+"start": 39.852,
+"end": 40.152,
+"ph": "wˈɛðə"
+},
+{
+"line": 4,
+"text": "something",
+"start": 40.152,
+"end": 40.552,
+"ph": "sˈʌmθɪŋ"
+},
+{
+"line": 4,
+"text": "touches",
+"start": 40.552,
+"end": 41.032,
+"ph": "tˈʌtʃɪz"
+},
+{
+"line": 4,
+"text": "it.",
+"start": 41.032,
+"end": 41.492,
+"ph": "ɪt"
+},
+{
+"line": 4,
+"text": "Santa",
+"start": 41.972,
+"end": 42.132,
+"ph": "sˈantə"
+},
+{
+"line": 4,
+"text": "Explained.",
+"start": 42.132,
+"end": 42.672,
+"ph": "ɛksplˈeɪnd"
+}
+]

@@ -1,0 +1,408 @@
+[
+{
+"line": 1,
+"text": "This",
+"start": 3.6,
+"end": 3.76,
+"ph": "ðˈɪs"
+},
+{
+"line": 1,
+"text": "hill",
+"start": 3.76,
+"end": 3.96,
+"ph": "hˈɪl"
+},
+{
+"line": 1,
+"text": "feels",
+"start": 3.96,
+"end": 4.38,
+"ph": "fˈiːlz"
+},
+{
+"line": 1,
+"text": "harder",
+"start": 4.38,
+"end": 4.84,
+"ph": "hˈɑːdə"
+},
+{
+"line": 1,
+"text": "than",
+"start": 4.84,
+"end": 5.2,
+"ph": "ðɐn"
+},
+{
+"line": 1,
+"text": "expected.",
+"start": 5.2,
+"end": 5.64,
+"ph": "ɛkspˈɛktɪd"
+},
+{
+"line": 1,
+"text": "Time",
+"start": 6.5,
+"end": 6.76,
+"ph": "tˈaɪm"
+},
+{
+"line": 1,
+"text": "to",
+"start": 6.76,
+"end": 6.96,
+"ph": "tuː"
+},
+{
+"line": 1,
+"text": "ask",
+"start": 6.96,
+"end": 7.24,
+"ph": "ˈask"
+},
+{
+"line": 1,
+"text": "the",
+"start": 7.24,
+"end": 7.48,
+"ph": "ðə"
+},
+{
+"line": 1,
+"text": "gears",
+"start": 7.48,
+"end": 7.74,
+"ph": "ɡˈiəz"
+},
+{
+"line": 1,
+"text": "for",
+"start": 7.74,
+"end": 8.06,
+"ph": "fɔː"
+},
+{
+"line": 1,
+"text": "help.",
+"start": 8.06,
+"end": 8.32,
+"ph": "hˈɛlp"
+},
+{
+"line": 2,
+"text": "On",
+"start": 12.413,
+"end": 12.533,
+"ph": "ˈɒn"
+},
+{
+"line": 2,
+"text": "this",
+"start": 12.533,
+"end": 12.673,
+"ph": "ðˈɪs"
+},
+{
+"line": 2,
+"text": "bicycle,",
+"start": 12.673,
+"end": 13.233,
+"ph": "bˈaɪsɪkəl"
+},
+{
+"line": 2,
+"text": "a",
+"start": 13.773,
+"end": 13.953,
+"ph": "ˈeɪ"
+},
+{
+"line": 2,
+"text": "larger",
+"start": 13.953,
+"end": 14.313,
+"ph": "lˈɑːdʒə"
+},
+{
+"line": 2,
+"text": "rear",
+"start": 14.313,
+"end": 14.693,
+"ph": "ɹˈiə"
+},
+{
+"line": 2,
+"text": "sprocket",
+"start": 14.693,
+"end": 15.213,
+"ph": "spɹˈɒkɪt"
+},
+{
+"line": 2,
+"text": "gives",
+"start": 15.213,
+"end": 15.693,
+"ph": "ɡˈɪvz"
+},
+{
+"line": 2,
+"text": "a",
+"start": 15.693,
+"end": 15.873,
+"ph": "ˈeɪ"
+},
+{
+"line": 2,
+"text": "lower",
+"start": 15.873,
+"end": 16.173,
+"ph": "lˈəʊə"
+},
+{
+"line": 2,
+"text": "gear",
+"start": 16.173,
+"end": 16.493,
+"ph": "ɡˈiə"
+},
+{
+"line": 2,
+"text": "ratio.",
+"start": 16.493,
+"end": 17.133,
+"ph": "ɹˈeɪʃɪˌəʊ"
+},
+{
+"line": 3,
+"text": "The",
+"start": 20.891,
+"end": 20.991,
+"ph": "ðə"
+},
+{
+"line": 3,
+"text": "wheel",
+"start": 20.991,
+"end": 21.171,
+"ph": "wˈiːl"
+},
+{
+"line": 3,
+"text": "travels",
+"start": 21.171,
+"end": 21.651,
+"ph": "tɹˈavəlz"
+},
+{
+"line": 3,
+"text": "less",
+"start": 21.651,
+"end": 22.111,
+"ph": "lˈɛs"
+},
+{
+"line": 3,
+"text": "for",
+"start": 22.111,
+"end": 22.411,
+"ph": "fɔː"
+},
+{
+"line": 3,
+"text": "each",
+"start": 22.411,
+"end": 22.671,
+"ph": "ˈiːtʃ"
+},
+{
+"line": 3,
+"text": "pedal",
+"start": 22.671,
+"end": 22.991,
+"ph": "pˈɛdəl"
+},
+{
+"line": 3,
+"text": "turn,",
+"start": 22.991,
+"end": 23.371,
+"ph": "tˈɜːn"
+},
+{
+"line": 3,
+"text": "but",
+"start": 24.071,
+"end": 24.131,
+"ph": "bˌʌt"
+},
+{
+"line": 3,
+"text": "the",
+"start": 24.131,
+"end": 24.251,
+"ph": "ðə"
+},
+{
+"line": 3,
+"text": "required",
+"start": 24.251,
+"end": 24.571,
+"ph": "ɹɪkwˈaɪəd"
+},
+{
+"line": 3,
+"text": "push",
+"start": 24.571,
+"end": 25.151,
+"ph": "pˈʊʃ"
+},
+{
+"line": 3,
+"text": "becomes",
+"start": 25.151,
+"end": 25.571,
+"ph": "bɪkˈʌmz"
+},
+{
+"line": 3,
+"text": "more",
+"start": 25.571,
+"end": 26.051,
+"ph": "mˈɔː"
+},
+{
+"line": 3,
+"text": "manageable.",
+"start": 26.051,
+"end": 26.451,
+"ph": "mˈanɪdʒəbəl"
+},
+{
+"line": 3,
+"text": "Gears",
+"start": 27.711,
+"end": 27.711,
+"ph": "ɡˈiəz"
+},
+{
+"line": 3,
+"text": "change",
+"start": 27.711,
+"end": 28.191,
+"ph": "tʃˈeɪndʒ"
+},
+{
+"line": 3,
+"text": "the",
+"start": 28.191,
+"end": 28.591,
+"ph": "ðə"
+},
+{
+"line": 3,
+"text": "trade-off;",
+"start": 28.591,
+"end": 29.071,
+"ph": "tɹˈeɪdɒf"
+},
+{
+"line": 3,
+"text": "they",
+"start": 29.511,
+"end": 29.671,
+"ph": "ðeɪ"
+},
+{
+"line": 3,
+"text": "don't",
+"start": 29.671,
+"end": 29.931,
+"ph": "dˈəʊnt"
+},
+{
+"line": 3,
+"text": "create",
+"start": 29.931,
+"end": 30.211,
+"ph": "kɹiːˈeɪt"
+},
+{
+"line": 3,
+"text": "energy.",
+"start": 30.211,
+"end": 30.611,
+"ph": "ˈɛnədʒi"
+},
+{
+"line": 4,
+"text": "Same",
+"start": 36.109,
+"end": 36.409,
+"ph": "sˈeɪm"
+},
+{
+"line": 4,
+"text": "hill.",
+"start": 36.409,
+"end": 36.809,
+"ph": "hˈɪl"
+},
+{
+"line": 4,
+"text": "More",
+"start": 36.809,
+"end": 37.469,
+"ph": "mˈɔː"
+},
+{
+"line": 4,
+"text": "sensible",
+"start": 37.469,
+"end": 37.829,
+"ph": "sˈɛnsɪbəl"
+},
+{
+"line": 4,
+"text": "conversation",
+"start": 37.829,
+"end": 38.629,
+"ph": "kɒnvəsˈeɪʃən"
+},
+{
+"line": 4,
+"text": "with",
+"start": 38.629,
+"end": 39.089,
+"ph": "wɪð"
+},
+{
+"line": 4,
+"text": "the",
+"start": 39.089,
+"end": 39.189,
+"ph": "ðə"
+},
+{
+"line": 4,
+"text": "bicycle.",
+"start": 39.189,
+"end": 39.709,
+"ph": "bˈaɪsɪkəl"
+},
+{
+"line": 4,
+"text": "Santa",
+"start": 40.469,
+"end": 40.609,
+"ph": "sˈantə"
+},
+{
+"line": 4,
+"text": "Explained.",
+"start": 40.609,
+"end": 41.209,
+"ph": "ɛksplˈeɪnd"
+}
+]

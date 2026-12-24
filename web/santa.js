@@ -248,5 +248,5 @@ export function buildSanta() {
     pom.position.copy(P3).add(V(-0.02, -0.08, 0.02));
     chin.rotation.z = p.sway[0] * 0.25; chin.rotation.x = -p.sway[1] * 0.2;
   }
-  return { root, body, head, apply, M, arms };
+  return { root, body, head, apply, M, arms, hat };
 }
