@@ -1,0 +1,415 @@
+[
+{
+"line": 1,
+"text": "You",
+"start": 2.6,
+"end": 2.74,
+"ph": "juː"
+},
+{
+"line": 1,
+"text": "wipe",
+"start": 2.74,
+"end": 3.0,
+"ph": "wˈaɪp"
+},
+{
+"line": 1,
+"text": "the",
+"start": 3.0,
+"end": 3.22,
+"ph": "ðə"
+},
+{
+"line": 1,
+"text": "window.",
+"start": 3.22,
+"end": 3.56,
+"ph": "wˈɪndəʊ"
+},
+{
+"line": 1,
+"text": "It",
+"start": 3.98,
+"end": 4.16,
+"ph": "ɪt"
+},
+{
+"line": 1,
+"text": "clears...",
+"start": 4.16,
+"end": 4.48,
+"ph": "klˈiəz"
+},
+{
+"line": 1,
+"text": "and",
+"start": 5.44,
+"end": 5.52,
+"ph": "and"
+},
+{
+"line": 1,
+"text": "then",
+"start": 5.52,
+"end": 5.64,
+"ph": "ðˈɛn"
+},
+{
+"line": 1,
+"text": "the",
+"start": 5.64,
+"end": 5.78,
+"ph": "ðə"
+},
+{
+"line": 1,
+"text": "fog",
+"start": 5.78,
+"end": 6.0,
+"ph": "fˈɒɡ"
+},
+{
+"line": 1,
+"text": "starts",
+"start": 6.0,
+"end": 6.6,
+"ph": "stˈɑːts"
+},
+{
+"line": 1,
+"text": "coming",
+"start": 6.6,
+"end": 6.88,
+"ph": "kˈʌmɪŋ"
+},
+{
+"line": 1,
+"text": "back.",
+"start": 6.88,
+"end": 7.22,
+"ph": "bˈak"
+},
+{
+"line": 2,
+"text": "Wiping",
+"start": 10.449,
+"end": 10.849,
+"ph": "wˈaɪpɪŋ"
+},
+{
+"line": 2,
+"text": "removes",
+"start": 10.849,
+"end": 11.289,
+"ph": "ɹɪmˈuːvz"
+},
+{
+"line": 2,
+"text": "the",
+"start": 11.289,
+"end": 11.789,
+"ph": "ðə"
+},
+{
+"line": 2,
+"text": "liquid",
+"start": 11.789,
+"end": 12.089,
+"ph": "lˈɪkwɪd"
+},
+{
+"line": 2,
+"text": "droplets.",
+"start": 12.089,
+"end": 12.669,
+"ph": "dɹˈɒplɪts"
+},
+{
+"line": 2,
+"text": "It",
+"start": 13.429,
+"end": 13.489,
+"ph": "ɪt"
+},
+{
+"line": 2,
+"text": "doesn't",
+"start": 13.489,
+"end": 13.809,
+"ph": "dˈʌzənt"
+},
+{
+"line": 2,
+"text": "necessarily",
+"start": 13.809,
+"end": 14.349,
+"ph": "nˌɛsɪsˈɛɹɪli"
+},
+{
+"line": 2,
+"text": "change",
+"start": 14.349,
+"end": 14.829,
+"ph": "tʃˈeɪndʒ"
+},
+{
+"line": 2,
+"text": "the",
+"start": 14.829,
+"end": 15.269,
+"ph": "ðə"
+},
+{
+"line": 2,
+"text": "cool",
+"start": 15.269,
+"end": 15.449,
+"ph": "kˈuːl"
+},
+{
+"line": 2,
+"text": "glass",
+"start": 15.449,
+"end": 15.909,
+"ph": "ɡlˈas"
+},
+{
+"line": 2,
+"text": "or",
+"start": 15.909,
+"end": 16.489,
+"ph": "ɔː"
+},
+{
+"line": 2,
+"text": "the",
+"start": 16.489,
+"end": 16.629,
+"ph": "ðə"
+},
+{
+"line": 2,
+"text": "moist",
+"start": 16.629,
+"end": 16.849,
+"ph": "mˈɔɪst"
+},
+{
+"line": 2,
+"text": "air",
+"start": 16.849,
+"end": 17.249,
+"ph": "ˈeə"
+},
+{
+"line": 2,
+"text": "around",
+"start": 17.249,
+"end": 17.729,
+"ph": "ɐɹˈaʊnd"
+},
+{
+"line": 2,
+"text": "it.",
+"start": 17.729,
+"end": 17.929,
+"ph": "ɪt"
+},
+{
+"line": 3,
+"text": "If",
+"start": 19.529,
+"end": 19.669,
+"ph": "ɪf"
+},
+{
+"line": 3,
+"text": "those",
+"start": 19.669,
+"end": 19.849,
+"ph": "ðˈəʊz"
+},
+{
+"line": 3,
+"text": "conditions",
+"start": 19.849,
+"end": 20.169,
+"ph": "kəndˈɪʃənz"
+},
+{
+"line": 3,
+"text": "remain,",
+"start": 20.169,
+"end": 20.909,
+"ph": "ɹɪmˈeɪn"
+},
+{
+"line": 3,
+"text": "more",
+"start": 21.529,
+"end": 21.709,
+"ph": "mˈɔː"
+},
+{
+"line": 3,
+"text": "water",
+"start": 21.709,
+"end": 22.069,
+"ph": "wˈɔːtə"
+},
+{
+"line": 3,
+"text": "vapour",
+"start": 22.069,
+"end": 22.349,
+"ph": "vˈeɪpə"
+},
+{
+"line": 3,
+"text": "can",
+"start": 22.349,
+"end": 22.789,
+"ph": "kˈan"
+},
+{
+"line": 3,
+"text": "condense.",
+"start": 22.789,
+"end": 23.329,
+"ph": "kəndˈɛns"
+},
+{
+"line": 3,
+"text": "Demisting",
+"start": 24.309,
+"end": 24.569,
+"ph": "dˈɛmɪstɪŋ"
+},
+{
+"line": 3,
+"text": "works",
+"start": 24.569,
+"end": 24.869,
+"ph": "wˈɜːks"
+},
+{
+"line": 3,
+"text": "on",
+"start": 24.869,
+"end": 25.229,
+"ph": "ˈɒn"
+},
+{
+"line": 3,
+"text": "the",
+"start": 25.229,
+"end": 25.329,
+"ph": "ðə"
+},
+{
+"line": 3,
+"text": "conditions",
+"start": 25.329,
+"end": 25.689,
+"ph": "kəndˈɪʃənz"
+},
+{
+"line": 3,
+"text": "too.",
+"start": 25.689,
+"end": 26.229,
+"ph": "tˈuː"
+},
+{
+"line": 4,
+"text": "Airflow,",
+"start": 31.933,
+"end": 32.313,
+"ph": "ˈeəfləʊ"
+},
+{
+"line": 4,
+"text": "moisture",
+"start": 32.593,
+"end": 32.973,
+"ph": "mˈɔɪstʃə"
+},
+{
+"line": 4,
+"text": "and",
+"start": 32.973,
+"end": 33.433,
+"ph": "and"
+},
+{
+"line": 4,
+"text": "glass",
+"start": 33.433,
+"end": 33.673,
+"ph": "ɡlˈas"
+},
+{
+"line": 4,
+"text": "temperature,",
+"start": 33.673,
+"end": 34.253,
+"ph": "tˈɛmpɹɪtʃə"
+},
+{
+"line": 4,
+"text": "not",
+"start": 34.813,
+"end": 35.013,
+"ph": "nˈɒt"
+},
+{
+"line": 4,
+"text": "simply",
+"start": 35.013,
+"end": 35.453,
+"ph": "sˈɪmpli"
+},
+{
+"line": 4,
+"text": "a",
+"start": 35.453,
+"end": 35.673,
+"ph": "ˈeɪ"
+},
+{
+"line": 4,
+"text": "more",
+"start": 35.673,
+"end": 35.873,
+"ph": "mˈɔː"
+},
+{
+"line": 4,
+"text": "enthusiastic",
+"start": 35.873,
+"end": 36.493,
+"ph": "ɛnθjˌuːziˈastɪk"
+},
+{
+"line": 4,
+"text": "cloth.",
+"start": 36.493,
+"end": 37.273,
+"ph": "klˈɒθ"
+},
+{
+"line": 4,
+"text": "Santa",
+"start": 38.153,
+"end": 38.333,
+"ph": "sˈantə"
+},
+{
+"line": 4,
+"text": "Explained.",
+"start": 38.333,
+"end": 38.953,
+"ph": "ɛksplˈeɪnd"
+}
+]

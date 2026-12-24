@@ -9,6 +9,8 @@ audio/**/*.wav
 out/*
 !out/description_ep2.txt
 !out/description_ep3.txt
+!out/description_ep4.txt
+!out/description_ep5.txt
 !out/description.txt
 
 # Never commit credentials
