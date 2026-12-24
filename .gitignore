@@ -8,6 +8,7 @@ frames*/
 audio/**/*.wav
 out/*
 !out/description_ep2.txt
+!out/description_ep3.txt
 !out/description.txt
 
 # Never commit credentials
