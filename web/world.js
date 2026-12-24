@@ -380,3 +380,7 @@ export function buildLandscape(kind) {
   return { scene, H };
 }
 export { mat, mesh, skyDome, softTex, cloudTex, woodTex };
+
+import { RoundedBoxGeometry as _RBG } from 'three/addons/geometries/RoundedBoxGeometry.js';
+export const box = (w, h, d, m, p, parent, sh = true) => mesh(new THREE.BoxGeometry(w, h, d), m, p, parent, sh);
+export const rbox = (w, h, d, r, m, p, parent) => mesh(new _RBG(w, h, d, 4, r), m, p, parent);

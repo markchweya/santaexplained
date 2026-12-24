@@ -1,0 +1,37 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link rel="stylesheet" href="/node_modules/@fontsource/fredoka/700.css">
+<link rel="stylesheet" href="/node_modules/@fontsource/fredoka/600.css">
+<link rel="stylesheet" href="/node_modules/@fontsource/playfair-display/800.css">
+<link rel="stylesheet" href="/node_modules/@fontsource/playfair-display/700-italic.css">
+<style>
+html,body{margin:0;background:#000;overflow:hidden}
+#stage{position:relative;width:1080px;height:1920px;transform-origin:0 0;overflow:hidden;font-family:Fredoka,sans-serif}
+canvas{position:absolute;left:0;top:0;width:1080px;height:1920px}
+#ui{position:absolute;inset:0}
+#cap{position:absolute;left:0;right:0;top:1320px;text-align:center;font-weight:700;font-size:104px;color:#fff;-webkit-text-stroke:16px #1a1030;paint-order:stroke fill;letter-spacing:1px;text-shadow:0 8px 0 rgba(20,10,40,.35)}
+#cap.key{color:#ffd84a}
+.pill{position:absolute;transform:translate(-50%,-50%);background:#fff6e6;color:#7a1420;border:4px solid #7a1420;border-radius:60px;padding:14px 38px;font-weight:600;font-size:40px;white-space:nowrap;box-shadow:0 8px 24px rgba(20,10,40,.28)}
+.pill small{display:block;font-size:30px;font-weight:600;color:#a0522d;text-align:center;line-height:1.1}
+#panel{position:absolute;left:560px;top:150px;width:490px;height:860px;background:rgba(255,246,230,.95);border:5px solid #7a1420;border-radius:36px;box-shadow:0 12px 40px rgba(10,10,40,.4);overflow:hidden}
+.tag{position:absolute;transform:translate(-50%,-50%);border-radius:22px;padding:10px 30px;font-weight:700;font-size:50px;letter-spacing:3px;border:5px solid #fff6e6;color:#fff6e6;background:rgba(30,30,60,.55)}
+.tag.on.cold{background:#2f86e0;box-shadow:0 0 40px #8cc6ff}
+.tag.on.moist{background:#6f5ad6;box-shadow:0 0 40px #c0b0ff}
+#end{position:absolute;left:50%;top:1290px;transform:translate(-50%,-50%);background:#fff6e6;border:5px solid #7a1420;border-radius:44px;padding:26px 60px 30px;text-align:center;box-shadow:0 14px 44px rgba(10,10,40,.45);white-space:nowrap}
+#end .t{font-family:'Playfair Display',serif;font-size:104px;color:#7a1420;font-weight:800;line-height:1}
+#end .t i{font-weight:700}
+#end .s{font-size:42px;color:#5a2a1a;font-weight:600;margin-top:12px}
+#fade{position:absolute;inset:0;background:#fbf6ea;opacity:0}
+.pill.q{font-size:38px;padding:10px 30px}
+.pill.s{font-size:32px;padding:8px 22px;border-width:3px}
+.pill.dark{background:#1d1614;color:#ffd84a;border-color:#ffd84a;letter-spacing:3px;font-weight:700}
+#end{top:520px;background:none;border:none;box-shadow:none}
+#end .t{color:#fff;text-shadow:0 6px 0 rgba(20,40,90,.35),0 0 40px rgba(20,60,140,.45)}
+#end .s{color:#fff;font-size:46px;letter-spacing:2px;margin-top:22px;text-shadow:0 4px 0 rgba(20,40,90,.35),0 0 30px rgba(20,60,140,.5)}
+</style>
+<script type="importmap">{"imports":{"three":"/node_modules/three/build/three.module.js","three/addons/":"/node_modules/three/examples/jsm/"}}</script>
+</head><body><div id="stage"><canvas id="c" width="1080" height="1920"></canvas>
+<div id="ui"><svg id="fx" viewBox="0 0 1080 1920" width="1080" height="1920" style="position:absolute;left:0;top:0"></svg>
+<div id="p1" class="pill"></div><div id="p2" class="pill"></div><div id="p3" class="pill"></div><div id="p4" class="pill"></div>
+<div id="end"><div class="t">santa<i>explained</i></div><div class="s">Big questions. A little Santa.</div></div>
+<div id="vig" style="position:absolute;inset:0;background:radial-gradient(ellipse at 50% 42%,rgba(0,0,0,0) 60%,rgba(8,6,30,.3) 100%)"></div><div id="cap"></div><div id="fade"></div></div></div>
+<script type="module" src="hill.js"></script></body></html>
