@@ -1,0 +1,15 @@
+/* "Why Do Some Coins Have Ridges?" - the two museum-style diagrams. Animations are held paused
+   and positioned by the renderer with a negative animation-delay, one frame at a time. */
+#fx .go { animation-play-state: paused; animation-fill-mode: both; animation-timing-function: ease-in-out; transform-box: fill-box; transform-origin: center; }
+#fx .metal { fill: #d9c27a; stroke: #8a7434; stroke-width: 5; }
+#fx .relief { fill: none; stroke: #8a7434; stroke-width: 5; stroke-linejoin: round; }
+#fx .teeth { fill: none; stroke: #8a7434; stroke-width: 16; stroke-dasharray: 5 7; }
+#fx .cut { fill: none; stroke: #ff8a4a; stroke-width: 9; stroke-linecap: round; }
+#fx .strip { fill: #cdb568; stroke: #8a7434; stroke-width: 5; }
+#fx .ridges { stroke: #7a6428; stroke-width: 9; }
+#fx .smooth { fill: #e6d28e; }
+#fx .ringmark { fill: none; stroke: #ff8a4a; stroke-width: 8; stroke-dasharray: 16 10; }
+
+@keyframes coin-turn  { from { transform: rotate(-24deg); } to { transform: rotate(18deg); } }
+@keyframes coin-slide { from { transform: translateX(0); }  to { transform: translateX(-168px); } }
+@keyframes coin-show  { from { opacity: 0; }               to { opacity: 1; } }
