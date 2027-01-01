@@ -21,3 +21,13 @@ Code-built 3D animated shorts for the santaexplained YouTube channel.
     python3 -m http.server 8765 &            # from the repo root
     cd render && node render.cjs 0 1755      # frames (split the range across workers)
     ffmpeg -framerate 24 -i frames/f_%05d.jpg -i audio/mix.wav -c:v libx264 -crf 17 -pix_fmt yuv420p -c:a aac -b:a 192k -shortest out/episode.mp4
+
+## Languages
+
+Newer episodes use more than JavaScript and Python, each where it does a real job:
+
+- **TypeScript** (`web/*.ts`): episode scripts. `npm run build:ts` compiles them, `npm run check:ts` type-checks them.
+- **GLSL** (`web/shaders/`): surface shaders, loaded by the episode script and spliced into the three.js materials.
+- **CSS** (`web/*.css`): the moving parts of the teaching diagrams, as keyframe animations the renderer holds paused and seeks frame by frame.
+- **Rust** (`tools/rs/`): command-line tools. `echo` makes echoes and room reflections from a voice recording; `framefix` finds and repairs flashed frames. Build with `npm run build:rs`.
+- **Python** (`audio/`): voice, timing and the sound mix.
