@@ -1,6 +1,7 @@
 // Shared engine for the long films: timing, lip sync per speaker, gaze, blinks, dialogue coverage, captions and the frame loop.
 // A film script calls initFilm(dir), builds its set and shots with the returned helpers, then F.run(def).
 import * as THREE from 'three';
+import * as LD from './land.js';
 import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
 import { buildSanta, V } from './santa.js';
 import { EffectComposer } from 'three/addons/postprocessing/EffectComposer.js';
@@ -13,7 +14,7 @@ export { THREE };
 export async function initFilm(dir, opt = {}) {
 const FPS = 24; const TM = await (await fetch(dir + '/timing.json')).json(); const DUR = TM.dur, LINES = TM.lines;
 const q = new URLSearchParams(location.search); const SC = +(q.get('s') || 1);
-const canvas = document.getElementById('c'); canvas.width = 1080 * SC; canvas.height = 1920 * SC;
+const canvas = document.getElementById('c'); canvas.width = LD.W * SC; canvas.height = LD.H * SC; LD.setup();
 const stage = document.getElementById('stage'); stage.style.transform = `scale(${SC})`;
 const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, preserveDrawingBuffer: true });
 renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.toneMappingExposure = opt.exposure ?? 0.95; renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFSoftShadowMap;
@@ -57,7 +58,7 @@ for (const who of WHO) { const ws = words.filter(w => w.who === who), k = LIPK[w
 function lipRaw(who, t) { const k = LIPK[who]; if (!k || !k.length) return REST; if (t <= k[0][0] || t >= k[k.length - 1][0]) return REST; let lo = 0, hi = k.length - 1; while (hi - lo > 1) { const m = (lo + hi) >> 1; if (k[m][0] <= t) lo = m; else hi = m; } const u = (t - k[lo][0]) / (k[hi][0] - k[lo][0]); return mix(k[lo][1], k[hi][1], u * u * (3 - 2 * u)); }
 const lip = (who, t) => mix(mix(lipRaw(who, t - 0.025), lipRaw(who, t + 0.025), 0.5), lipRaw(who, t), 0.5);
 const santa = buildSanta(); window.__s = santa; if (opt.santaScale) santa.root.scale.setScalar(opt.santaScale);
-const cam = new THREE.PerspectiveCamera(30, 1080 / 1920, 0.05, 300);
+const cam = new THREE.PerspectiveCamera(30, LD.W / LD.H, 0.05, 300);
 const nrm = a => { const l = Math.hypot(...a) || 1; return a.map(x => x / l); }, add = (a, b, k = 1) => a.map((x, i) => x + b[i] * k), v3 = a => new THREE.Vector3(a[0], a[1], a[2]);
 const OPEN = [0.1, 0.06, 0.06, 0.1, 0.15], PINCH = [0.55, 0.5, 0.9, 0.92, 0.92], UP = [0, 1, 0];
 const RREST = { pos: [-0.52, 0.2, 0.14], f: [0.12, -1, 0.3], n: [0.7, 0, -0.5], curl: [0.3, 0.28, 0.3, 0.34, 0.38], pole: [-0.7, -1, -0.35] };
@@ -73,13 +74,13 @@ const fio = (t, a, b, d = 0.3) => clamp01((t - a) / d) * clamp01((b - t) / d); c
 const ADDR = LINES.map((L, j) => { for (let i = j - 1; i >= 0 && LINES[i].seq === L.seq; i--) if (LINES[i].who !== L.who) return LINES[i].who; for (let i = j + 1; i < LINES.length && LINES[i].seq === L.seq; i++) if (LINES[i].who !== L.who) return LINES[i].who; return 'CAM'; });
 const $ = id => document.getElementById(id);
 const show = (el, o) => { el.style.opacity = o; el.style.visibility = o <= 0.001 ? 'hidden' : 'visible'; };
-const pill = (id, text, x, y, o, cls = 'q') => { const el = $(id); if (el._t !== text) { el.innerHTML = text; el._t = text; } el.className = 'pill ' + cls; el.style.left = x + 'px'; el.style.top = y + 'px'; show(el, o); };
+const pill = (id, text, x, y, o, cls = 'q') => { const el = $(id); if (el._t !== text) { el.innerHTML = text; el._t = text; } el.className = 'pill ' + cls; LD.pillStyle(el, x, y); show(el, o); };
 
 function run(def) {
   const scene = def.scene, CAST = def.cast, KEYS = Object.keys(CAST), HH = { S: def.hhS ?? 1.5 }; scene.add(santa.root); scene.environment = env; scene.environmentIntensity = def.envI ?? 0.5;
   for (const k of KEYS) { const c = CAST[k]; scene.add(c.p.g); c.p.g.rotation.order = 'YXZ'; c.p.g.scale.setScalar(c.scale ?? 1); HH[k] = c.hh; }
   Object.assign(ADDR, def.ADDR ?? {}); const GT = def.GT ?? {}, IL = def.IL ?? {}, SD = def.SD; for (const s of SHOTS) { s.def = SD[s.key]; if (!s.def) throw new Error('no shot ' + s.key); }
-  const cam = new THREE.PerspectiveCamera(30, 1080 / 1920, 0.05, 400); F.cam = cam;
+  const cam = new THREE.PerspectiveCamera(30, LD.W / LD.H, 0.05, 400); F.cam = cam;
   const rt = new THREE.WebGLRenderTarget(canvas.width, canvas.height, { samples: 4, type: THREE.HalfFloatType });
   const composer = new EffectComposer(renderer, rt); composer.addPass(new RenderPass(scene, cam)); composer.addPass(new UnrealBloomPass(new THREE.Vector2(canvas.width, canvas.height), def.bloom ?? 0.07, 0.6, 1.9)); composer.addPass(new OutputPass());
   const setPL = o => { for (const k of ['S', ...KEYS]) { const a = o[k]; PL[k] = a ? { x: a[0], y: a[1], z: a[2], r: a[3], vis: true, hh: a[4] ?? HH[k] } : { x: 0, y: -80, z: 0, r: 0, vis: false, hh: HH[k] }; } };
@@ -104,21 +105,21 @@ function run(def) {
     for (const i of [0, 1]) { const d = DEFH(k, i), w = x['h' + i]; if (w) d.lerp(P.toLocal(v3(w)), x['w' + i] ?? 1); P.setHand(i, d); } }
   const KEYW = def.KEYW ?? /^$/; let wi = 0;
   function captions(t, top) { const cap = $('cap'); if (wi >= words.length || words[wi].start - 0.02 > t) wi = 0; while (wi < words.length - 1 && words[wi + 1].start - 0.02 <= t) wi++; const w = words[wi], n = words[wi + 1], end = n && n.start - w.end < 0.35 ? n.start : w.end + 0.22;
-    if (t < w.start - 0.02 || t >= end) { show(cap, 0); return; } cap.textContent = w.text; cap.className = KEYW.test(cl(w.text)) ? 'key' : ''; show(cap, 1); cap.style.top = top + 'px'; cap.style.fontSize = (w.text.length > 10 ? 84 : 104) + 'px'; }
+    if (t < w.start - 0.02 || t >= end) { show(cap, 0); return; } cap.textContent = w.text; cap.className = KEYW.test(cl(w.text)) ? 'key' : ''; show(cap, 1); if (!LD.capStyle(cap, w.text.length, top === 1540)) { cap.style.top = top + 'px'; cap.style.fontSize = (w.text.length > 10 ? 84 : 104) + 'px'; } }
   const endT = LINES[LINES.length - 1].end + (def.endGap ?? 1.3);
   function frame(t) {
     const sh = shotAt(t), d = sh.def; let il = null; for (const k in IL) if (t >= IL[k][0] && t < IL[k][1]) il = IL[k]; const io = il ? clamp01((t - il[0]) / 0.35) * clamp01((il[1] - t) / 0.35) : 0, over = il && il[4];
     for (const id of ['p1', 'p2', 'p3', 'p4']) show($(id), 0);
     if (io < 0.999 || over) {
       setPL(d.place(t)); let c = null, hide = ''; if (d.ins) for (const q of d.ins) if (t >= q[0] && t < q[1]) { c = typeof q[2] === 'function' ? q[2](t) : push(q[2], 0.04 * (t - q[0]) / Math.max(0.5, Math.min(q[1], sh.end) - q[0])); hide = q[3] ?? ''; break; } c ??= coverage(t, sh);
-      cam.position.set(c[0], c[1], c[2]); tgt.set(c[3], c[4], c[5]); cam.lookAt(tgt); cam.fov = c[6]; cam.updateProjectionMatrix(); hide += def.pre?.(t, sh, c, hide) ?? ''; for (const k of hide) if (PL[k]) PL[k].vis = false;
+      cam.position.set(c[0], c[1], c[2]); tgt.set(c[3], c[4], c[5]); cam.lookAt(tgt); cam.fov = LD.fovL(c[6]); cam.updateProjectionMatrix(); hide += def.pre?.(t, sh, c, hide) ?? ''; for (const k of hide) if (PL[k]) PL[k].vis = false;
       def.reset?.(); const p1 = poseS(t - 0.26, sh, X0()), p0 = poseS(t - 0.13, sh, X0()); def.reset?.(); const X = X0(), p = poseS(t, sh, X);
       p.sway = [p.sway[0] + (p.head[0] - p0.head[0]) * 1.6 + (p0.head[0] - p1.head[0]) * 0.8, p.sway[1] + (p.head[1] - p0.head[1]) * 1.6]; santa.root.visible = PL.S.vis; santa.apply(p);
       if (X.Rw || X.Lw) { santa.root.updateMatrixWorld(true); if (X.Rw) p.R = mix(p.R, toBody(X.Rw, RREST.pole), X.Rw.w ?? 1); if (X.Lw) p.L = mix(p.L, toBody(X.Lw, LREST.pole), X.Lw.w ?? 1); santa.apply(p); }
       def.props?.(t, X, sh, p); for (const k of KEYS) applyPerson(k, t, sh, X[k]); def.post?.(t, X, sh);
       for (const q of X.pills ?? []) pill(q[0], q[1], q[2], q[3], q[4] * (over ? 1 : 1 - io), q[5]); window.__scene = scene; composer.render();
     }
-    const fx = $('fx'); fx.innerHTML = il ? def.illustration(il[2], t, il[3]) : ''; fx.style.opacity = io;
+    const fx = $('fx'); fx.innerHTML = il ? def.illustration(il[2], t, il[3]) : ''; fx.style.opacity = io; if (il && !over) LD.fit(fx, il[2] + il[0], il[0], il[1], tt => def.illustration(il[2], tt, il[3]));
     show($('end'), clamp01((t - endT) / 0.6)); $('fade').style.opacity = Math.max(clamp01(1 - t / 0.4), clamp01((t - DUR + 0.5) / 0.45)); captions(t, il && !over ? 1540 : 1500);
   }
   return document.fonts.ready.then(async () => { for (const f of ['700 80px Fredoka', '600 40px Fredoka']) await document.fonts.load(f);

@@ -1,5 +1,6 @@
 // "The Popcorn Mystery" - long film
 import * as THREE from 'three';
+import * as LD from './land.js';
 import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
 import { buildSanta, V } from './santa.js';
 import { EffectComposer } from 'three/addons/postprocessing/EffectComposer.js';
@@ -14,7 +15,7 @@ import { rng } from './santa.js';
 
 const FPS = 24; const TM = await (await fetch('pop/timing.json')).json(); const DUR = TM.dur, LINES = TM.lines;
 const q = new URLSearchParams(location.search); const SC = +(q.get('s') || 1);
-const canvas = document.getElementById('c'); canvas.width = 1080 * SC; canvas.height = 1920 * SC;
+const canvas = document.getElementById('c'); canvas.width = LD.W * SC; canvas.height = LD.H * SC; LD.setup();
 const stage = document.getElementById('stage'); stage.style.transform = `scale(${SC})`;
 const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, preserveDrawingBuffer: true });
 renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.toneMappingExposure = 0.95; renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFSoftShadowMap;
@@ -63,7 +64,7 @@ const lip = (who, t) => mix(mix(lipRaw(who, t - 0.025), lipRaw(who, t + 0.025), 
 const santa = buildSanta(), CIN = buildCinema(); CIN.scene.add(santa.root); CIN.scene.environment = env; CIN.scene.environmentIntensity = 0.5;
 const PP = { N: buildPerson({ ...NOOR, headScale: 1.5 }), M: buildPerson({ ...MILO, headScale: 1.4 }), A: buildPerson({ ...AMINA, headScale: 1.4 }) }, SCL = { N: 0.78, M: 1, A: 1 }, HH = { S: 1.5, N: 1.2, M: 1.53, A: 1.53 };
 for (const k of 'NMA') { CIN.scene.add(PP[k].g); PP[k].g.rotation.order = 'YXZ'; PP[k].g.scale.setScalar(SCL[k]); } CIN.extras.forEach(e => e.g.rotation.order = 'YXZ');
-const cam = new THREE.PerspectiveCamera(30, 1080 / 1920, 0.05, 300);
+const cam = new THREE.PerspectiveCamera(30, LD.W / LD.H, 0.05, 300);
 const rt = new THREE.WebGLRenderTarget(canvas.width, canvas.height, { samples: 4, type: THREE.HalfFloatType });
 const composer = new EffectComposer(renderer, rt); composer.addPass(new RenderPass(CIN.scene, cam)); composer.addPass(new UnrealBloomPass(new THREE.Vector2(canvas.width, canvas.height), 0.07, 0.6, 1.9)); composer.addPass(new OutputPass());
 const nrm = a => { const l = Math.hypot(...a) || 1; return a.map(x => x / l); }, add = (a, b, k = 1) => a.map((x, i) => x + b[i] * k), v3 = a => new THREE.Vector3(a[0], a[1], a[2]);
@@ -285,24 +286,24 @@ function setMode(mode, t) { const L = CIN.lights, a = mode === 'audi'; CIN.lob.v
 // ---------- DOM overlays
 const $ = id => document.getElementById(id);
 const show = (el, o) => { el.style.opacity = o; el.style.visibility = o <= 0.001 ? 'hidden' : 'visible'; };
-const pill = (id, text, x, y, o, cls = 'q') => { const el = $(id); if (el._t !== text) { el.innerHTML = text; el._t = text; } el.className = 'pill ' + cls; el.style.left = x + 'px'; el.style.top = y + 'px'; show(el, o); };
+const pill = (id, text, x, y, o, cls = 'q') => { const el = $(id); if (el._t !== text) { el.innerHTML = text; el._t = text; } el.className = 'pill ' + cls; LD.pillStyle(el, x, y); show(el, o); };
 const KEYW = /^(popcorn|kernel|kernels|cloud|hull|starch|water|steam|pressure|heat|heats|gel|foam|pop|popped|cracks|squeezed|soft|strong|nine|seventh|package|snack|performance|secret)$/;
 let wi = 0;
 function captions(t, top) { const cap = $('cap'); if (wi >= words.length || words[wi].start - 0.02 > t) wi = 0; while (wi < words.length - 1 && words[wi + 1].start - 0.02 <= t) wi++; const w = words[wi], n = words[wi + 1], end = n && n.start - w.end < 0.35 ? n.start : w.end + 0.22;
-  if (t < w.start - 0.02 || t >= end) { show(cap, 0); return; } cap.textContent = w.text; cap.className = KEYW.test(cl(w.text)) ? 'key' : ''; show(cap, 1); cap.style.top = top + 'px'; cap.style.fontSize = (w.text.length > 10 ? 84 : 104) + 'px'; }
+  if (t < w.start - 0.02 || t >= end) { show(cap, 0); return; } cap.textContent = w.text; cap.className = KEYW.test(cl(w.text)) ? 'key' : ''; show(cap, 1); if (!LD.capStyle(cap, w.text.length, false)) { cap.style.top = top + 'px'; cap.style.fontSize = (w.text.length > 10 ? 84 : 104) + 'px'; } }
 function frame(t) {
   const sh = shotAt(t), d = sh.def; let il = null; for (const k in IL) if (t >= IL[k][0] && t < IL[k][1]) il = IL[k]; const io = il ? clamp01((t - il[0]) / 0.35) * clamp01((il[1] - t) / 0.35) : 0;
   for (const id of ['p1', 'p2', 'p3', 'p4']) show($(id), 0);
   if (io < 0.999) {
     setMode(d.mode ?? 'lobby', t); setPL(d.place(t)); let c = null, hide = ''; if (d.ins) for (const q of d.ins) if (t >= q[0] && t < q[1]) { c = typeof q[2] === 'function' ? q[2](t) : push(q[2], 0.04 * (t - q[0]) / Math.max(0.5, Math.min(q[1], sh.end) - q[0])); hide = q[3] ?? ''; break; } c ??= coverage(t, sh);
-    cam.position.set(c[0], c[1], c[2]); tgt.set(c[3], c[4], c[5]); cam.lookAt(tgt); cam.fov = c[6]; cam.updateProjectionMatrix(); if (c[2] < -0.4 && d.mode !== 'audi' && c[0] < 30 && !hide.includes('+')) hide += 'M'; CIN.bw.visible = c[2] > -1.9; for (const k of hide) if (PL[k]) PL[k].vis = false;
+    cam.position.set(c[0], c[1], c[2]); tgt.set(c[3], c[4], c[5]); cam.lookAt(tgt); cam.fov = LD.fovL(c[6]); cam.updateProjectionMatrix(); if (c[2] < -0.4 && d.mode !== 'audi' && c[0] < 30 && !hide.includes('+')) hide += 'M'; CIN.bw.visible = c[2] > -1.9; for (const k of hide) if (PL[k]) PL[k].vis = false;
     resetProps(); const p1 = poseS(t - 0.26, sh, X0()), p0 = poseS(t - 0.13, sh, X0()); resetProps(); const X = X0(), p = poseS(t, sh, X);
     p.sway = [p.sway[0] + (p.head[0] - p0.head[0]) * 1.6 + (p0.head[0] - p1.head[0]) * 0.8, p.sway[1] + (p.head[1] - p0.head[1]) * 1.6]; santa.root.visible = PL.S.vis; santa.apply(p);
     if (X.Rw || X.Lw) { santa.root.updateMatrixWorld(true); if (X.Rw) p.R = mix(p.R, toBody(X.Rw, RREST.pole), X.Rw.w ?? 1); if (X.Lw) p.L = mix(p.L, toBody(X.Lw, LREST.pole), X.Lw.w ?? 1); santa.apply(p); }
     applyProps(t, X); for (const k of 'NMA') applyPerson(k, t, sh, X[k]); if (d.mode !== 'audi') applyExtras(t, X);
     for (const q of X.pills ?? []) pill(q[0], q[1], q[2], q[3], q[4] * (1 - io), q[5]); composer.render();
   }
-  const fx = $('fx'); fx.innerHTML = il ? illustration(il[2], t, il[3]) : ''; fx.style.opacity = io;
+  const fx = $('fx'); fx.innerHTML = il ? illustration(il[2], t, il[3]) : ''; fx.style.opacity = io; if (il) LD.fit(fx, il[2] + il[0], il[0], il[1], tt => illustration(il[2], tt, il[3]));
   const eo2 = clamp01((t - LE(87) - 1.3) / 0.6); show($('end'), eo2); $('fade').style.opacity = Math.max(clamp01(1 - t / 0.4), clamp01((t - DUR + 0.5) / 0.45)); captions(t, il ? 1540 : 1500);
 }
 await document.fonts.ready; for (const f of ['700 80px Fredoka', '600 40px Fredoka']) await document.fonts.load(f);

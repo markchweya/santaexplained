@@ -43,9 +43,11 @@ function kern(cx, cy, s, t, o) {
 const thermo = (x, y, T, o) => o <= 0.01 ? '' : `<g opacity="${o.toFixed(2)}"><rect x="${x - 22}" y="${y - 400}" width="44" height="420" rx="22" fill="#0d1330" stroke="#cfe3ff" stroke-width="5"/><rect x="${x - 11}" y="${y - 380 + 380 * (1 - c01((T - 20) / 180))}" width="22" height="${380 * c01((T - 20) / 180) + 20}" rx="11" fill="${mixc('#ffb35a', '#ff5a3c', c01((T - 20) / 160))}"/><circle cx="${x}" cy="${y + 30}" r="38" fill="${mixc('#ffb35a', '#ff5a3c', c01((T - 20) / 160))}" stroke="#cfe3ff" stroke-width="5"/></g>` + txt(x, y + 130, Math.round(T) + ' \u00b0C', 46, o) + txt(x, y - 430, 'Heat', 36, o, 'middle', '#cfe3ff');
 const gauge = (x, y, P, o) => { if (o <= 0.01) return ''; const a = Math.PI * (1 - c01((P - 1) / 9) * 0.9) + 0.16; return `<g opacity="${o.toFixed(2)}"><path d="M${x - 110} ${y}a110 110 0 0 1 220 0" fill="none" stroke="#cfe3ff" stroke-width="14" stroke-linecap="round"/><path d="M${x + 34} ${y - 105}a110 110 0 0 1 76 105" fill="none" stroke="#ff6a4a" stroke-width="14" stroke-linecap="round"/><line x1="${x}" y1="${y}" x2="${x + Math.cos(a) * 88}" y2="${y - Math.sin(a) * 88}" stroke="#fff" stroke-width="10" stroke-linecap="round"/><circle cx="${x}" cy="${y}" r="14" fill="#fff"/></g>` + txt(x, y + 62, P.toFixed(P < 9.95 ? 1 : 0).replace('.0', '') + ' \u00d7', 46, o) + txt(x, y - 140, 'Pressure', 36, o, 'middle', '#cfe3ff'); };
 const frame = (tag) => DEFS + `<rect width="1080" height="1920" fill="url(#ibg)"/><rect x="40" y="150" width="1000" height="1290" rx="50" fill="none" stroke="#cfe3ff" stroke-width="5" opacity="0.55"/>` + txt(540, 118, tag, 34, 0.85, 'middle', '#cfe3ff');
+const frameL = (tag) => DEFS + `<rect width="1920" height="1080" fill="url(#ibg)"/><rect x="40" y="70" width="1840" height="780" rx="50" fill="none" stroke="#cfe3ff" stroke-width="5" opacity="0.55"/>` + txt(960, 50, tag, 30, 0.85, 'middle', '#cfe3ff') + '<g id="ilb" data-box="70,90,1780,740">';
+export const illustration = (scene, t, c) => { const h = ill0(scene, t, c); return globalThis.__LAND ? h + '</g>' : h; };
 const fio = (t, a, b, d = 0.4) => c01((t - a) / d) * c01((b - t) / d);
-export function illustration(scene, t, c) {
-  const CX = 540, CY = 800, S = 250; let h = frame(scene === 'pop' ? 'ILLUSTRATION \u00b7 SLOWED DOWN' : 'ILLUSTRATION');
+function ill0(scene, t, c) {
+  const CX = 540, CY = 800, S = 250; let h = (globalThis.__LAND ? frameL : frame)(scene === 'pop' ? 'ILLUSTRATION \u00b7 SLOWED DOWN' : 'ILLUSTRATION');
   if (scene === 'cut') {
     const open = sm((t - c.tCut) / 1.3), hullPass = t >= c.tHull2;
     h += txt(540, 262, hullPass ? 'The hull: a snug jacket' : 'Inside a popcorn kernel', 56);
