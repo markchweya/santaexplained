@@ -1,0 +1,12 @@
+/* "Why Can Tap Water Look Cloudy, Then Clear?" - the pressure-change diagram.
+   Animations are held paused and positioned by the renderer with a negative animation-delay. */
+#fx .go { animation-play-state: paused; animation-fill-mode: both; animation-timing-function: ease-in-out; transform-box: fill-box; transform-origin: center; }
+#fx .pipe { fill: #2f6fa8; fill-opacity: 0.55; stroke: #cfe6ff; stroke-width: 5; }
+#fx .glass { fill: #bfe6ff; fill-opacity: 0.22; stroke: #ffffff; stroke-opacity: 0.85; stroke-width: 5; }
+#fx .dot { fill: #eaf6ff; }
+#fx .bub { fill: #ffffff; fill-opacity: 0.25; stroke: #ffffff; stroke-width: 3; }
+#fx .flow { fill: none; stroke: #7fd0ff; stroke-width: 12; stroke-linecap: round; stroke-linejoin: round; }
+
+@keyframes dot-drift { from { transform: translateX(-14px); } to { transform: translateX(14px); } }
+@keyframes bub-grow  { 0% { transform: translateY(0) scale(0.15); opacity: 0; } 25% { opacity: 1; } 100% { transform: translateY(-170px) scale(1); opacity: 1; } }
+@keyframes flow-nudge { 0% { transform: translateX(0); } 50% { transform: translateX(18px); } 100% { transform: translateX(0); } }
