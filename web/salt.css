@@ -1,0 +1,17 @@
+/* "Why Does Salt Help Ice Melt in Some Conditions?" - the two teaching diagrams.
+   Animations are held paused and positioned by the renderer with a negative animation-delay. */
+#fx .go { animation-play-state: paused; animation-fill-mode: both; animation-timing-function: ease-in-out; transform-box: fill-box; transform-origin: center; }
+#fx .ice { fill: #cfeaf7; stroke: #ffffff; stroke-width: 5; }
+#fx .film { fill: #7fd0ff; fill-opacity: 0.55; }
+#fx .grain { fill: #ffffff; stroke: #c9d3e6; stroke-width: 3; }
+#fx .ion { fill: #ffd84a; }
+#fx .scale { fill: #25356e; stroke: #cfd9ff; stroke-width: 4; }
+#fx .mark { stroke: #ffffff; stroke-width: 8; stroke-linecap: round; }
+#fx .mark.low { stroke: #ffd84a; }
+#fx .band { fill: #ffd84a; fill-opacity: 0.22; }
+#fx .pt { fill: none; stroke: #7fd0ff; stroke-width: 10; stroke-linecap: round; stroke-linejoin: round; }
+
+@keyframes grain-dissolve { 0% { transform: scale(1); opacity: 1; } 100% { transform: scale(0.12); opacity: 0; } }
+@keyframes ion-spread { 0% { transform: translate(0, 0); opacity: 0; } 20% { opacity: 1; } 100% { transform: translate(var(--dx), var(--dy)); opacity: 1; } }
+@keyframes mark-drop { from { transform: translateY(0); } to { transform: translateY(150px); } }
+@keyframes pt-bob { 0% { transform: translateY(0); } 50% { transform: translateY(14px); } 100% { transform: translateY(0); } }
