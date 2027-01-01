@@ -1,0 +1,15 @@
+/* "Where Does the Pencil Mark Go When You Erase It?" - the enlarged paper-surface diagram.
+   Animations are held paused and positioned by the renderer with a negative animation-delay. */
+#fx .go { animation-play-state: paused; animation-fill-mode: both; animation-timing-function: ease-out; transform-box: fill-box; transform-origin: center; }
+#fx .sheet { fill: #f3ecdb; stroke: #cbbf9f; stroke-width: 4; }
+#fx .fibre { fill: none; stroke: #d9cba6; stroke-width: 15; stroke-linecap: round; }
+#fx .fibre.top { stroke: #e9dfc4; stroke-width: 13; }
+#fx .fleck { fill: #4a4a52; }
+#fx .fleck.b { fill: #6a6a73; }
+#fx .tipbody { fill: #e3b94f; stroke: #a8862f; stroke-width: 4; }
+#fx .tipwood { fill: #e8c9a0; stroke: #b08a5a; stroke-width: 4; }
+#fx .tiplead { fill: #3a3a40; }
+
+@keyframes fleck-land { from { opacity: 0; transform: translate(26px, -38px) scale(1.5); } to { opacity: 1; transform: translate(0, 0) scale(1); } }
+@keyframes tip-travel { from { transform: translate(0, 0); } to { transform: translate(560px, 300px); } }
+@keyframes fibre-in   { from { opacity: 0; } to { opacity: 1; } }
