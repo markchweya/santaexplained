@@ -28,3 +28,4 @@ tools/rs/target/
 web/echo.js
 web/coin.js
 web/glsl.js
+web/eraser.js
