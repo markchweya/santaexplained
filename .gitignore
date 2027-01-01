@@ -22,3 +22,7 @@ out/*
 tokens.json
 client_secret.json
 __pycache__/
+
+# Build outputs: Rust binaries and JavaScript compiled from TypeScript
+tools/rs/target/
+web/echo.js
