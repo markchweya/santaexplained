@@ -12,6 +12,7 @@ export function buildPerson(o) {
   const sk = mesh(new THREE.SphereGeometry(0.16, 28, 20), skin, [0, 0.13, 0], head); sk.scale.set(0.94, 1.08, 0.96);
   const hc = mesh(new THREE.SphereGeometry(0.168, 24, 16, 0, 6.283, 0, 1.75), hair, [0, 0.15, -0.012], head); hc.scale.set(0.97, 1.08, 1.0); hc.rotation.x = -0.32;
   if (o.style === 'bun') { mesh(new THREE.SphereGeometry(0.085, 16, 12), hair, [0, 0.2, -0.17], head); for (let i = -3; i <= 3; i++) { const b = mesh(new THREE.CapsuleGeometry(0.012, 0.2, 4, 8), hair, [i * 0.04, 0.24, -0.04], head, false); b.rotation.x = -1.1; } }
+  if (o.style === 'bob') { for (const sx of [-1, 1]) mesh(new THREE.CapsuleGeometry(0.055, 0.15, 6, 12), hair, [sx * 0.15, -0.01, -0.03], head); const b = mesh(new THREE.SphereGeometry(0.17, 18, 14), hair, [0, 0.0, -0.09], head); b.scale.set(1.02, 1.05, 0.75); }
   if (o.style === 'puffs') for (const sx of [-1, 1]) mesh(new THREE.SphereGeometry(0.085, 16, 12), hair, [sx * 0.15, 0.05, -0.08], head);
   if (o.style === 'curls') for (let i = 0; i < 16; i++) { const a = i / 16 * 6.283; mesh(new THREE.SphereGeometry(0.05, 10, 8), hair, [Math.cos(a) * 0.12, 0.27 + 0.02 * Math.sin(i * 2.1), Math.sin(a) * 0.12 - 0.02], head, false); }
   const eyes = [-1, 1].map(sx => { const e = new THREE.Group(); e.position.set(sx * 0.058, 0.14, 0.132); head.add(e); const w = mesh(new THREE.SphereGeometry(0.036, 16, 12), mat(0xffffff, { roughness: 0.25 }), null, e, false); w.scale.set(1, 1.15, 0.55);

@@ -29,3 +29,4 @@ web/echo.js
 web/coin.js
 web/glsl.js
 web/eraser.js
+web/band.js
