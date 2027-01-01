@@ -1,0 +1,20 @@
+/* "Why Does an Echo Answer Back?" - the two teaching diagrams.
+   Every moving part is a CSS animation that the renderer holds paused and positions with a negative
+   animation-delay, so frame N always shows the same instant. */
+#fx .go { animation-play-state: paused; animation-fill-mode: both; animation-timing-function: linear; transform-box: fill-box; }
+#fx .hall { fill: #223070; stroke: #cfd8ff; stroke-width: 6; }
+#fx .wall { stroke: #f3e6c4; stroke-width: 16; stroke-linecap: round; }
+#fx .pulse { fill: none; stroke: #ffd84a; stroke-width: 9; stroke-linecap: round; }
+#fx .pulse.back { stroke: #ffb35a; stroke-dasharray: 18 12; }
+#fx .ring { fill: none; stroke: #ffd84a; stroke-width: 6; transform-origin: center; }
+#fx .ring.image { stroke: #ffb35a; stroke-dasharray: 14 10; }
+#fx .track { fill: #121a40; stroke: #8fa0e8; stroke-width: 4; }
+#fx .fill { fill: #7fd0ff; transform-origin: left center; }
+#fx .blip { fill: #ffd84a; }
+#fx .blip.late { fill: #ffb35a; }
+
+@keyframes echo-out   { from { transform: translateX(0); opacity: 1; }      to { transform: translateX(640px); opacity: 0.85; } }
+@keyframes echo-back  { from { transform: translateX(640px); opacity: 0.8; } to { transform: translateX(0); opacity: 0.55; } }
+@keyframes echo-bar   { from { transform: scaleX(0); }                      to { transform: scaleX(1); } }
+@keyframes echo-ring  { from { transform: scale(0.04); opacity: 1; }        to { transform: scale(1); opacity: 0; } }
+@keyframes echo-fade  { from { opacity: 0; }                                to { opacity: 1; } }
