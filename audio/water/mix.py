@@ -4,7 +4,7 @@ import sys; sys.path.insert(0, 'audio')
 from mixlib import *
 import numpy as np
 C = start('water'); T = C['T']; DUR = C['dur']
-score('A', 84, quiet=lambda t: 0.35 if t < 3.4 else 1.0)
+score('C', 84, quiet=lambda t: 0.35 if t < 3.4 else 1.0)
 bed(0, DUR, 260, 0.007)
 def hiss(t0, t1, g, a, b, pan=0.0, rise=False):
     x = bp(noise(t1 - t0), a, b); n = len(x); tt = np.arange(n) / SR; e = np.minimum(1, np.minimum(tt / 0.08, (tt[-1] - tt) / 0.12))
