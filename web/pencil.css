@@ -1,0 +1,14 @@
+/* "Why Does a Pencil Look Bent in Water?" - the refraction ray diagram.
+   Animations are held paused and positioned by the renderer with a negative animation-delay. */
+#fx .go { animation-play-state: paused; animation-fill-mode: both; animation-timing-function: ease-in-out; transform-box: fill-box; transform-origin: center; }
+#fx .water { fill: #2f6fb0; fill-opacity: 0.45; }
+#fx .surface { stroke: #bfe6ff; stroke-width: 6; }
+#fx .normal { stroke: #cfd9ff; stroke-width: 3; stroke-dasharray: 10 10; opacity: 0.6; }
+#fx .ray { stroke: #ffd84a; stroke-width: 9; stroke-linecap: round; fill: none; stroke-dasharray: 380; }
+#fx .back { stroke: #ffffff; stroke-width: 5; stroke-linecap: round; fill: none; stroke-dasharray: 14 14; opacity: 0.85; }
+#fx .real { fill: #ffd84a; stroke: #fff; stroke-width: 4; }
+#fx .seen { fill: none; stroke: #ffffff; stroke-width: 6; }
+#fx .eye { fill: #fff; stroke: #1b2a63; stroke-width: 5; }
+
+@keyframes ray-draw { from { stroke-dashoffset: 380; } to { stroke-dashoffset: 0; } }
+@keyframes seen-pulse { 0% { transform: scale(0.8); opacity: 0.5; } 50% { transform: scale(1.15); opacity: 1; } 100% { transform: scale(0.8); opacity: 0.5; } }
