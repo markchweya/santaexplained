@@ -1,0 +1,15 @@
+/* "Why Does the Escalator Handrail Move Too?" - the handrail loop schematic.
+   Animations are held paused and positioned by the renderer with a negative animation-delay. */
+#fx .go { animation-play-state: paused; animation-fill-mode: both; animation-timing-function: linear; transform-box: fill-box; transform-origin: center; }
+#fx .body { fill: #24357a; stroke: #cfd9ff; stroke-width: 4; }
+#fx .seen { fill: none; stroke: #ffd84a; stroke-width: 14; stroke-linecap: round; stroke-dasharray: 34 22; }
+#fx .hidden { fill: none; stroke: #ffd84a; stroke-width: 10; stroke-linecap: round; stroke-dasharray: 12 16; opacity: 0.55; }
+#fx .steps { fill: none; stroke: #bfe6ff; stroke-width: 12; stroke-dasharray: 30 10; }
+#fx .wheel { fill: #ff9a8a; stroke: #fff; stroke-width: 4; }
+#fx .spoke { stroke: #fff; stroke-width: 5; stroke-linecap: round; }
+#fx .guide { fill: #7fd0ff; }
+
+@keyframes belt { from { stroke-dashoffset: 0; } to { stroke-dashoffset: -56; } }
+@keyframes belt-hidden { from { stroke-dashoffset: 0; } to { stroke-dashoffset: -28; } }
+@keyframes chain { from { stroke-dashoffset: 0; } to { stroke-dashoffset: -40; } }
+@keyframes turn { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
