@@ -5,8 +5,8 @@
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "build:ts": "esbuild web/echo.ts web/coin.ts web/eraser.ts web/band.ts web/water.ts web/salt.ts web/glsl.ts --outdir=web --format=esm --target=es2022",
-    "check:ts": "tsc --noEmit --target es2022 --module es2022 --moduleResolution bundler --lib es2022,dom web/echo.ts web/coin.ts web/eraser.ts web/band.ts web/water.ts web/salt.ts",
+    "build:ts": "esbuild web/echo.ts web/coin.ts web/eraser.ts web/band.ts web/water.ts web/salt.ts web/banana.ts web/glsl.ts --outdir=web --format=esm --target=es2022",
+    "check:ts": "tsc --noEmit --target es2022 --module es2022 --moduleResolution bundler --lib es2022,dom web/echo.ts web/coin.ts web/eraser.ts web/band.ts web/water.ts web/salt.ts web/banana.ts",
     "build:rs": "cargo build --release --manifest-path tools/rs/Cargo.toml"
   },
   "keywords": [],
