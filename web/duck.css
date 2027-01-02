@@ -1,0 +1,13 @@
+/* "How Does Water Roll Off a Duck?" - the enlarged feather diagram.
+   Animations are held paused and positioned by the renderer with a negative animation-delay. */
+#fx .go { animation-play-state: paused; animation-fill-mode: both; animation-timing-function: ease-in-out; transform-box: fill-box; transform-origin: center; }
+#fx .shaft { stroke: #f3ead8; stroke-width: 12; stroke-linecap: round; fill: none; }
+#fx .barb { stroke: #b9c9e8; stroke-width: 6; stroke-linecap: round; fill: none; stroke-dasharray: 260; }
+#fx .hook { stroke: #ffd84a; stroke-width: 4; stroke-linecap: round; fill: none; }
+#fx .lens { fill: #1b2a63; stroke: #cfd9ff; stroke-width: 5; }
+#fx .bead { fill: #7fd0ff; fill-opacity: 0.8; stroke: #e6f6ff; stroke-width: 4; }
+#fx .down { stroke: #8fa0cc; stroke-width: 5; stroke-linecap: round; fill: none; opacity: 0.8; }
+
+@keyframes barb-draw { from { stroke-dashoffset: 260; } to { stroke-dashoffset: 0; } }
+@keyframes hook-in { from { opacity: 0; transform: scale(0.6); } to { opacity: 1; transform: scale(1); } }
+@keyframes bead-roll { 0% { transform: translate(0, 0); } 100% { transform: translate(170px, 46px); } }
