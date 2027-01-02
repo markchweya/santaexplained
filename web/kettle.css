@@ -1,0 +1,17 @@
+/* "Why Can a Kettle Get Noisy Before It Boils?" - the labelled cutaway drawings.
+   Animations are held paused and positioned by the renderer with a negative animation-delay. */
+#fx .go { animation-play-state: paused; animation-fill-mode: both; animation-timing-function: ease-in-out; transform-box: fill-box; transform-origin: center; }
+#fx .wall { fill: none; stroke: #cfd9ff; stroke-width: 8; stroke-linejoin: round; }
+#fx .plate { fill: #ff8a5c; }
+#fx .hot { fill: #ff8a5c; fill-opacity: 0.32; }
+#fx .cool { fill: #2f6fb0; fill-opacity: 0.45; }
+#fx .surface { stroke: #bfe6ff; stroke-width: 6; fill: none; }
+#fx .vap { fill: #ffffff; fill-opacity: 0.18; stroke: #ffffff; stroke-width: 4; }
+#fx .gone { fill: none; stroke: #7fd0ff; stroke-width: 3; stroke-dasharray: 5 7; }
+
+@keyframes seed { 0% { transform: scale(0); } 45% { transform: scale(1); } 80% { transform: scale(1); } 100% { transform: scale(0); } }
+@keyframes rise-collapse { 0% { transform: translateY(0) scale(0.3); } 18% { transform: translateY(-30px) scale(1); } 62% { transform: translateY(-250px) scale(0.75); } 92% { transform: translateY(-330px) scale(0.08); } 100% { transform: translateY(-335px) scale(0); } }
+@keyframes inward { 0% { transform: scale(1.6); opacity: 0; } 40% { opacity: 0.9; } 100% { transform: scale(0.2); opacity: 0; } }
+@keyframes rise-through { 0% { transform: translateY(0) scale(0.3); opacity: 1; } 15% { transform: translateY(-40px) scale(1); } 90% { transform: translateY(var(--h)) scale(1.15); opacity: 1; } 100% { transform: translateY(var(--h)) scale(1.5); opacity: 0; } }
+@keyframes ripple { 0% { transform: translateY(0); } 50% { transform: translateY(-7px); } 100% { transform: translateY(0); } }
+@keyframes clock-fill { from { transform: scaleX(0.25); } to { transform: scaleX(1); } }
