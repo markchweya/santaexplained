@@ -41,3 +41,6 @@ web/rail.js
 web/lift.js
 web/liftset.js
 web/liftill.js
+web/fridge.js
+web/fridgeset.js
+web/fridgeill.js
