@@ -1,0 +1,26 @@
+/* "The Lift That Knows Where to Stop" - educational-screen drawings.
+   Animations are held paused and positioned by the renderer with a negative animation-delay. */
+#fx .go { animation-play-state: paused; animation-fill-mode: both; animation-timing-function: ease-in-out; transform-box: fill-box; transform-origin: center; }
+#fx .shaft { fill: #16204f; stroke: #8fa0e8; stroke-width: 4; }
+#fx .railg { stroke: #6f7fc8; stroke-width: 5; }
+#fx .rope { stroke: #e9ecff; stroke-width: 5; }
+#fx .sheave { fill: #d18a3a; stroke: #fff; stroke-width: 5; }
+#fx .spoke { stroke: #fff; stroke-width: 6; stroke-linecap: round; }
+#fx .car { fill: #f2ead8; stroke: #fff; stroke-width: 5; }
+#fx .cw { fill: #7d8494; stroke: #fff; stroke-width: 5; }
+#fx .floor { stroke: #ffd84a; stroke-width: 6; stroke-dasharray: 18 10; }
+#fx .box { fill: #24357a; stroke: #cfd9ff; stroke-width: 4; }
+#fx .ok { fill: #2f9d62; stroke: #fff; stroke-width: 4; }
+#fx .no { fill: #c0503e; stroke: #fff; stroke-width: 4; }
+#fx .flow { fill: none; stroke: #ffd84a; stroke-width: 7; stroke-dasharray: 4 22; stroke-linecap: round; }
+#fx .bar { fill: #7fd0ff; }
+#fx .bar2 { fill: #ffd84a; }
+
+@keyframes car-up { from { transform: translateY(0); } to { transform: translateY(-330px); } }
+@keyframes cw-down { from { transform: translateY(0); } to { transform: translateY(330px); } }
+@keyframes spin { from { transform: rotate(0deg); } to { transform: rotate(-540deg); } }
+@keyframes ease-stop { 0% { transform: translateY(0); } 100% { transform: translateY(var(--d)); } }
+@keyframes flow { from { stroke-dashoffset: 0; } to { stroke-dashoffset: -26; } }
+@keyframes grow { from { transform: scaleY(0); } to { transform: scaleY(1); } }
+@keyframes shrink { from { transform: scaleX(1); } to { transform: scaleX(0.04); } }
+@keyframes part { from { transform: translateX(0); } to { transform: translateX(var(--d)); } }
