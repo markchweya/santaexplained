@@ -1,0 +1,21 @@
+/* "The Refrigerator That Sends Heat Outside" - teaching-screen drawings.
+   Colours are a teaching code for conditions (hotter / cooler, higher / lower pressure), not the fluid's real colour.
+   Animations are held paused and positioned by the renderer with a negative animation-delay. */
+#fx .pipe { fill: none; stroke-width: 16; stroke-linecap: round; stroke-linejoin: round; }
+#fx .hotv { stroke: #ff7a4d; } #fx .liq { stroke: #ffc44d; } #fx .cold { stroke: #4aa8ff; } #fx .coolv { stroke: #a9d8ff; }
+#fx .dim { opacity: 0.28; }
+#fx .flowdash { fill: none; stroke: #ffffff; stroke-width: 5; stroke-linecap: round; stroke-dasharray: 2 34; opacity: 0.85; }
+#fx .part { fill: #24357a; stroke: #cfd9ff; stroke-width: 4; }
+#fx .part.hl { stroke: #ffd84a; stroke-width: 8; }
+#fx .heat { fill: none; stroke: #ff9a6b; stroke-width: 9; stroke-linecap: round; }
+#fx .work { fill: none; stroke: #ffe36b; stroke-width: 9; stroke-linecap: round; stroke-dasharray: 18 12; }
+#fx .air { fill: none; stroke: #d6e6ff; stroke-width: 6; stroke-linecap: round; stroke-dasharray: 6 16; }
+#fx .cab { fill: #18224f; stroke: #8fa0e8; stroke-width: 4; }
+#fx .shell { fill: #e9e2cf; } #fx .foam { fill: #f2c879; } #fx .liner { fill: #f6f7f4; }
+#fx .band { fill: #2f9d62; opacity: 0.35; }
+#fx .trace { fill: none; stroke: #7fd0ff; stroke-width: 6; stroke-linejoin: round; }
+
+@keyframes fr-flow { from { stroke-dashoffset: 0; } to { stroke-dashoffset: -36; } }
+@keyframes fr-pulse { 0%, 100% { opacity: 0.55; } 50% { opacity: 1; } }
+@keyframes fr-drift { from { transform: translate(0, 0); opacity: 0; } 20% { opacity: 1; } to { transform: translate(var(--dx), var(--dy)); opacity: 0; } }
+@keyframes fr-creep { from { stroke-dashoffset: 0; } to { stroke-dashoffset: -28; } }
