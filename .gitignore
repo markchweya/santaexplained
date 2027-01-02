@@ -38,3 +38,6 @@ web/pencil.js
 web/ice.js
 web/kettle.js
 web/rail.js
+web/lift.js
+web/liftset.js
+web/liftill.js
