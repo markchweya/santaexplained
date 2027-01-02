@@ -1,0 +1,13 @@
+/* "Why Does a Cut Banana Turn Brown?" - the reaction schematic.
+   Animations are held paused and positioned by the renderer with a negative animation-delay. */
+#fx .go { animation-play-state: paused; animation-fill-mode: both; animation-timing-function: ease-in-out; transform-box: fill-box; transform-origin: center; }
+#fx .node { fill: #25356e; stroke: #cfd9ff; stroke-width: 4; }
+#fx .enz { fill: #2f7d5b; stroke: #bff0d6; stroke-width: 4; }
+#fx .flow { stroke: #cfd9ff; stroke-width: 6; stroke-linecap: round; fill: none; opacity: 0.7; }
+#fx .cmp { fill: #f3e6a6; }
+#fx .oxy { fill: #7fd0ff; }
+#fx .sw { stroke: #ffffff; stroke-width: 5; fill: #f6ecc4; }
+
+@keyframes dot-travel { 0% { transform: translate(0, 0); opacity: 0; } 15% { opacity: 1; } 85% { opacity: 1; } 100% { transform: translate(var(--dx), var(--dy)); opacity: 0; } }
+@keyframes enz-pulse { 0% { transform: scale(1); } 50% { transform: scale(1.06); } 100% { transform: scale(1); } }
+@keyframes swatch-brown { from { fill: #f6ecc4; } to { fill: #9a7048; } }
