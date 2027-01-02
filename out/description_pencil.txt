@@ -1,0 +1,9 @@
+A pencil looks bent where it enters water. Take it out and it is still perfectly straight.
+
+In this Short: the change is in the path of the light, not in the wood. Light travels differently through water and air, and at their boundary its direction can change. That is refraction. Your visual system traces the arriving light straight back, so the submerged part appears displaced from the part above the surface, and the offset changes as the viewpoint moves.
+
+The vessel view is a computed animation: the pencil stays one rigid piece and only its apparent position under water is drawn, through the flat front wall. The ray drawing shows one ray and leaves the vessel wall out.
+
+Santa Explained: big questions, a little Santa.
+
+#shorts #science #refraction #light #santaexplained
