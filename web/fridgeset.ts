@@ -57,7 +57,7 @@ export async function buildFridge(scene: any) {
   const W = new THREE.Vector3();
   return { door, SHELF: [FX - 0.08, SHELFY, FRONT - 0.3] as [number, number, number], APPLE: [FX + 0.2, SHELFY, FRONT - 0.32] as [number, number, number],
     handle(): [number, number, number] { door.updateMatrixWorld(); W.set(HL[0], HL[1], HL[2] + 0.03).applyMatrix4(door.matrixWorld); return [W.x, W.y, W.z]; },
-    set(open: number) { const a = open * 1.5; door.rotation.y = -a; const lit = open > 0.02 ? 1 : 0; (lamp.material as any).emissiveIntensity = 2.2 * lit; light.intensity = 2.4 * lit; const sq = Math.min(1, open * 40); for (const q of gask) q.scale.z = 0.55 + 0.45 * sq; } };
+    set(open: number) { const a = open * 1.5; door.rotation.y = -a; const lit = open > 0.02 ? 1 : 0; (lamp.material as any).emissiveIntensity = 0.9 * lit; light.intensity = 1.2 * lit; const sq = Math.min(1, open * 40); for (const q of gask) q.scale.z = 0.55 + 0.45 * sq; } };
 }
 
 // Small props: lunch box (P1), contact thermometer (P2), apples (P5), gasket sample, notebook.

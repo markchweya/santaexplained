@@ -18,7 +18,7 @@ const S = (k: string) => SHT[k].start;
 // ---------- set, props, cast
 await buildKitchen(scene); const fr = await buildFridge(scene), pr = buildProps(scene), IY = ISL[1];
 const CUT: Vec3 = [-1.75, IY, 0.1], cut = buildCutaway(scene, CUT);
-const LB0: Vec3 = [0.3, IY, 0.1], SH0: Vec3 = [FX - 0.1, SHELFY, FRONT - 0.13], SH: Vec3 = [FX - 0.1, SHELFY, FRONT - 0.3], APF: Vec3 = [FX + 0.26, SHELFY, FRONT - 0.4], API: Vec3 = [0.02, IY, 0.28], TH0: Vec3 = [-2.05, IY, 0.36], THF: Vec3 = [FX + 0.2, SHELFY, FRONT - 0.2], SEAL: Vec3 = [-1.95, IY, -0.22], NOTE: Vec3 = [-0.1, IY + 0.006, -0.12];
+const LB0: Vec3 = [0.3, IY, 0.1], SH0: Vec3 = [FX - 0.1, SHELFY, FRONT - 0.13], SH: Vec3 = [FX - 0.1, SHELFY, FRONT - 0.3], APF: Vec3 = [FX + 0.26, SHELFY, FRONT - 0.4], API: Vec3 = [0.02, IY, 0.28], TH0: Vec3 = [-2.05, IY, 0.36], THF: Vec3 = [FX + 0.2, SHELFY, FRONT - 0.2], SEAL: Vec3 = [-2.02, IY, 0.38], NOTE: Vec3 = [-0.1, IY + 0.006, -0.12];
 pr.apples[1].position.set(-0.55, IY, -0.18); pr.apples[2].position.set(-0.66, IY, -0.08); pr.seal.position.set(SEAL[0], SEAL[1] + 0.006, SEAL[2]);
 rbox(0.2, 0.012, 0.27, 0.004, mat(0xf4efe2, { roughness: 0.9 }), [NOTE[0], NOTE[1], NOTE[2]], scene); const nc = document.createElement('canvas'); nc.width = 256; nc.height = 340; const ng = nc.getContext('2d')!, ntex = new THREE.CanvasTexture(nc);
 { const pg = mesh(new THREE.PlaneGeometry(0.19, 0.26), new THREE.MeshBasicMaterial({ map: ntex }), [NOTE[0], NOTE[1] + 0.0065, NOTE[2]], scene, false); pg.rotation.x = -PI / 2; }
@@ -70,7 +70,7 @@ const thermoAt = (t: number): Vec3 => t < T.th0 ? TH_HAND() : t < T.th1 ? arc(TH
 const barAt = (t: number) => t < T.th1 ? 0.5 : t < S('2C') ? 0.5 + 0.24 * (1 - Math.exp(-(t - T.th1) * 0.9)) : 0.22;
 let NOW = 0;
 function props(t: number, X: Extra) { NOW = t; const a = doorA(t), macro = t >= S('5D') && t < LE(40) + 0.3; fr.set(macro ? 0.5 : a / 1.5); fr.door.visible = !macro; if (!macro) fr.door.rotation.y = -a;
-  const lp = lunchAt(t), ls = lidState(t), inHand = (t > T.pick1 + 0.8 && t < T.put1) || (t > t8 + 0.2 && t < T.set4 - 0.7) || (t > T.pick5 + 0.8 && t < T.put5); pr.lunch.position.set(lp[0], lp[1], lp[2]); pr.lunch.rotation.y = inHand ? sAt(t)[3] : 0; pr.lid.position.set(ls[2], 0.085 + ls[0], ls[2] * 0.2); pr.lid.rotation.z = ls[1];
+  const lp = lunchAt(t), ls = lidState(t), inHand = (t > T.pick1 + 0.8 && t < T.put1) || (t > t8 + 0.2 && t < T.set4 - 0.7) || (t > T.pick5 + 0.8 && t < T.put5); pr.lunch.position.set(lp[0], lp[1], lp[2]); pr.lunch.rotation.y = inHand ? sAt(t)[3] : 0; pr.lid.position.set(0, 0.085 + ls[0] * (ls[2] > 0.25 ? 0.2 : 1) - 0.08 * sm(clamp01(ls[2] / 0.3)) * (ls[2] > 0 ? 1 : 0), ls[2] * 0.7); pr.lid.rotation.z = ls[1];
   const ap = appleAt(t); pr.apples[0].visible = !!ap; if (ap) pr.apples[0].position.set(ap[0], ap[1], ap[2]);
   const th = thermoAt(t); pr.thermo.position.set(th[0], th[1], th[2]); pr.thermo.rotation.y = t < S('2C') ? 0.5 : 0; pr.setBar(barAt(t));
   pr.squash(fio(t, T.seal, T.seal2, 0.35)); cut.set(Math.max(0, t - LS(19)) / 11);
@@ -97,15 +97,15 @@ function sAct(t: number, p: Pose, X: Extra) { const s = sAt(t), b = sAt(t + 0.04
   for (const [a, b] of [[T.press1, T.press2], [T.press3, T.press4]]) { put(-1, add3(lid, [0.09, -0.005 * fio(t, a, a + 0.5, 0.15), 0.06]), fio(t, a - 0.9, b + 0.5, 0.4), 0.15); put(1, add3(lid, [-0.09, -0.005 * fio(t, b, b + 0.5, 0.15), -0.06]), fio(t, a - 0.7, b + 0.7, 0.4), 0.15); }
   for (const [a, b] of [[T.pick1 - 0.5, T.rel1 + 0.2], [t8 - 1.6, T.set4 + 0.3], [T.pick5 - 0.5, T.rel5 + 0.2]]) put(1, add3(lp, [0.0, 0.0, 0.02]), fio(t, a, b, 0.45), 0.2);
   const ap = appleAt(t); if (ap) { put(-1, add3(ap, [0, 0.06, 0]), fio(t, T.grab - 1.0, T.set3 + 0.4, 0.4), 0.55); put(-1, add3(ap, [0, 0.06, 0]), fio(t, T.lidUp + 0.4, T.apIn + 0.4, 0.4), 0.55); }
-  put(-1, add3(lid, [0.3 * (lidState(t)[2] / 0.3), 0.02 + lidState(t)[0], 0]), Math.max(fio(t, T.lidUp - 0.5, T.lidUp + 1.1, 0.35), fio(t, T.lidOn - 1.1, T.lidOn + 0.3, 0.35)), 0.4);
+  put(-1, add3(lp, [0, 0.13 + lidState(t)[0] - 0.08 * sm(clamp01(lidState(t)[2] / 0.3)), lidState(t)[2] * 0.7]), Math.max(fio(t, T.lidUp - 0.5, T.lidUp + 1.1, 0.35), fio(t, T.lidOn - 1.1, T.lidOn + 0.3, 0.35)), 0.4);
   if (R) X.Rw = hand(s, (R as any)[0], (R as any)[1], -1, 0.3, (R as any)[2]); if (L) { const h = hand(s, (L as any)[0], (L as any)[1], 1, 0.1, (L as any)[2]); if ((L as any)[2] === 0.2) h.n = [0, 1, 0] as any; X.Lw = h; }
   const bend = Math.max(fio(t, T.put1 - 0.2, T.rel1 + 0.3, 0.5), fio(t, T.grab - 0.8, T.grab + 0.8, 0.5), fio(t, T.put5 - 0.2, T.rel5 + 0.3, 0.5), fio(t, t8 - 1.5, t8 + 0.3, 0.5)); if (bend > 0.01) p.lean = [p.lean[0] + 0.14 * bend, p.lean[1], p.lean[2]];
   if (t > LS(54) && t < LS(56)) p.head = [p.head[0], p.head[1], 0.16 * fio(t, LS(54), LS(56) - 0.4, 0.6)]; if (t > LE(67)) p.smile += 0.3 * ramp(t, LE(67), LE(67) + 0.8); }
 
 // ---------- cameras
 const on = (s: Spot, dx: number, h: number, dz: number, f: number, th = 1.15): Cam => [s[0] + dx, h, s[2] + dz, s[0], th, s[2], f];
-const WIDE: Cam = [0.3, 1.75, 6.6, 0.3, 1.1, -0.6, 32], ISLC: Cam = [-1.0, 1.6, 4.4, -1.0, 1.15, -0.3, 30], FL: Cam = [FX - 2.3, 1.55, FRONT + 3.2, FX - 0.35, 1.1, FRONT - 0.1, 30], INT: Cam = [FX + 0.06, SHELFY + 0.3, FRONT - FD + 0.14, FX - 0.22, 1.28, FRONT + 0.9, 58], SHELFC: Cam = [FX - 0.35, 1.32, FRONT + 0.95, FX + 0.02, SHELFY + 0.06, FRONT - 0.28, 30];
-const CUTC: Cam = [CUT[0] + 0.25, IY + 0.5, 2.0, CUT[0], IY + 0.33, CUT[2], 24], LBC: Cam = [LB0[0] + 0.5, IY + 0.5, LB0[2] + 1.1, LB0[0] + 0.05, IY + 0.1, LB0[2], 26];
+const WIDE: Cam = [-0.2, 1.8, 7.4, -0.2, 1.1, -0.6, 34], ISLC: Cam = [-1.0, 1.6, 4.4, -1.0, 1.15, -0.3, 30], FL: Cam = [FX + 2.3, 1.75, FRONT + 3.6, FX - 0.45, 1.1, FRONT + 0.1, 34], INT: Cam = [FX + 0.12, SHELFY + 0.14, FRONT - FD + 0.14, FX - 0.36, 1.52, FRONT + 0.9, 66], SHELFC: Cam = [FX + 0.05, SHELFY + 0.3, FRONT + 0.25, FX - 0.04, SHELFY + 0.04, FRONT - 0.3, 56];
+const CUTC: Cam = [CUT[0] + 0.25, IY + 0.5, 2.0, CUT[0], IY + 0.33, CUT[2], 24], LBC: Cam = [LB0[0] + 0.15, IY + 0.8, LB0[2] + 1.7, LB0[0] + 0.15, IY + 0.12, LB0[2], 28];
 const CV: Record<string, Cam> = { N: on(BASE.N, 0.3, 1.25, 3.0, 22, 1.08), A: on(BASE.A, 0.2, 1.58, 3.2, 22, 1.45), L: on(BASE.L, 0.9, 1.58, 3.0, 24, 1.42), W: WIDE };
 function camFor(who: string, _L: any, _sh: any, t: number): Cam { if (who !== 'S') return CV[who] ?? WIDE; const s = sAt(t); return Math.abs(s[3]) > 1.5 ? FL : on(s, 0.3, 1.62, 3.3, 24, 1.42); }
 const SD: Record<string, any> = {
@@ -123,7 +123,7 @@ const SD: Record<string, any> = {
   '6D': { focus: 'NOTE', ins: [[LS(48) + 0.6, LE(48) + 0.3, [NOTE[0] + 0.45, IY + 0.62, NOTE[2] + 0.55, NOTE[0], NOTE[1], NOTE[2], 24] as Cam]] },
   '7A': { focus: 'L' }, '7B': { focus: 'L' }, '7C': { focus: 'FRIDGE', ov: [['S', LS(56), 9999, 'CUT']] }, '7D': { focus: 'CUT' },
   '8A': { focus: 'LUNCH', ins: [[t8, T.w4, FL], [T.w4, T.set4 - 0.2, [0.7, 1.6, 4.2, 0.55, 1.1, 0.1, 30] as Cam], [T.set4 - 0.2, T.pick5 + 0.3, LBC], [T.pick5 + 0.3, T.o5 + 1.8, FL], [T.o5 + 1.8, T.put5 + 1.0, INT], [T.put5 + 1.0, 9999, SHELFC]] },
-  '8B': { focus: 'HANDLE', ins: [[S('8B'), T.c5 + 2.6, [FX - 1.1, 1.3, FRONT + 2.1, FX + 0.05, 1.05, FRONT, 28] as Cam]] },
+  '8B': { focus: 'HANDLE', ins: [[S('8B'), T.c5 + 2.6, FL]] },
   '8C': { focus: 'A', ins: [[S('8C'), LS(64) + 2.2, WIDE]] }, '8D': { focus: 'CAM', ov: [['S', S('8D'), LS(66) + 1.0, 'FRIDGE']] },
 };
 for (const k in SD) SD[k].place = placeAll;
